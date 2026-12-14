@@ -124,13 +124,37 @@
     const grid = document.getElementById("educationList");
     grid.innerHTML = "";
     t.education.forEach((ed) => {
-      const card = el("article", "edu-card");
-      card.appendChild(el("h3", "", ed.school));
-      card.appendChild(el("div", "edu-degree", ed.degree));
-      card.appendChild(el("div", "edu-meta", `${ed.period} | ${ed.location}`));
-      const ul = el("ul", "edu-specs");
-      ed.specialties.forEach((s) => ul.appendChild(el("li", "", s)));
-      card.appendChild(ul);
+      const isFoundation = ed.layout === "foundation";
+      const card = el("article", `edu-card ${isFoundation ? "edu-card-foundation" : "edu-card-pillar"}`);
+
+      const head = el("div", "edu-head");
+      const headMain = el("div");
+      if (ed.tag) {
+        headMain.appendChild(el("span", "edu-tag", ed.tag));
+      }
+      headMain.appendChild(el("h3", "", ed.school));
+      headMain.appendChild(el("div", "edu-degree", ed.degree));
+      head.appendChild(headMain);
+
+      const metaBox = el("div", "edu-meta-box");
+      metaBox.appendChild(el("span", "edu-period", ed.period));
+      metaBox.appendChild(el("span", "edu-loc", ed.location));
+      head.appendChild(metaBox);
+      card.appendChild(head);
+
+      const modulesWrap = el("div", "edu-modules");
+      (ed.modules || []).forEach((mod) => {
+        const group = el("div", "edu-module-group");
+        group.appendChild(el("div", "edu-module-title", mod.title));
+        const chips = el("div", "edu-chips");
+        (mod.items || []).forEach((item) => {
+          chips.appendChild(el("span", "edu-chip", item));
+        });
+        group.appendChild(chips);
+        modulesWrap.appendChild(group);
+      });
+      card.appendChild(modulesWrap);
+
       grid.appendChild(card);
     });
   }

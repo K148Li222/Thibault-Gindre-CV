@@ -752,58 +752,160 @@ h2 {
   padding: 2px 8px;
 }
 
-/* Education Pillars */
+/* Education Architectural Diptych + Foundation Plinth */
 .edu-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
 }
 
 .edu-card {
   border-top: 3px solid var(--navy);
   box-shadow: inset 0 2px 0 var(--brass), 0 4px 16px rgba(15, 34, 61, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.edu-card-foundation {
+  grid-column: 1 / -1;
+  border-top: 2px solid var(--brass);
+  box-shadow: 0 4px 14px rgba(15, 34, 61, 0.035);
+  background: linear-gradient(90deg, var(--surface) 0%, var(--surface-tint) 100%);
+  padding: 20px 26px;
+}
+
+.edu-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.edu-card-foundation .edu-head {
+  padding-bottom: 10px;
+}
+
+.edu-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #6b5017;
+  background: var(--brass-pale);
+  border: 1px solid var(--brass-border);
+  padding: 2px 9px;
+  margin-bottom: 7px;
 }
 
 .edu-card h3 {
   font-family: var(--font-display);
-  font-size: 1rem;
-  letter-spacing: 0.6px;
+  font-size: 1.08rem;
+  letter-spacing: 0.7px;
   color: var(--navy);
+  line-height: 1.25;
 }
 
 .edu-degree {
-  font-size: 0.9rem;
+  font-size: 0.91rem;
   font-weight: 600;
   color: var(--slate-accent);
-  margin-top: 5px;
+  margin-top: 4px;
 }
 
-.edu-meta {
+.edu-meta-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.edu-period {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--brass);
-  margin-top: 7px;
-  margin-bottom: 11px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--surface-tint);
+  border: 1px solid var(--border);
+  padding: 3px 9px;
+  white-space: nowrap;
 }
 
-.edu-specs {
-  margin-left: 16px;
-  font-size: 0.88rem;
+.edu-loc {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--brass);
+  white-space: nowrap;
+}
+
+.edu-modules {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.edu-module-group {
+  background: var(--surface-tint);
+  border: 1px solid var(--border);
+  border-left: 2.5px solid var(--brass);
+  padding: 10px 13px;
+}
+
+.edu-card-foundation .edu-module-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  background: var(--surface);
+  padding: 9px 13px;
+}
+
+.edu-module-title {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--navy);
+  margin-bottom: 7px;
+}
+
+.edu-card-foundation .edu-module-title {
+  margin-bottom: 0;
+  color: var(--brass);
+}
+
+.edu-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.edu-chip {
+  font-size: 0.8rem;
   color: var(--text-soft);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 3px 9px;
+  line-height: 1.3;
 }
 
-.edu-specs li {
-  margin-bottom: 4px;
-}
-
-.edu-specs li::marker {
-  color: var(--brass);
+.edu-card-foundation .edu-chip {
+  background: var(--surface-tint);
 }
 
 /* Expandable Engineering Projects */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  align-items: start;
   gap: 16px;
 }
 
@@ -1102,8 +1204,8 @@ h2 {
 @media (max-width: 920px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-photo-col { order: -1; justify-content: flex-start; }
-  .quick-facts, .edu-grid, .skills-grid, .contact-meta-grid { grid-template-columns: repeat(2, 1fr); }
-  .projects-grid, .two-col-grid { grid-template-columns: 1fr; }
+  .quick-facts, .skills-grid, .contact-meta-grid { grid-template-columns: repeat(2, 1fr); }
+  .edu-grid, .projects-grid, .two-col-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
 }
 
