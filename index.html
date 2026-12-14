@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thibault Gindre | Mechanical, Systems &amp; CAD Automation Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="deco-backdrop no-print" aria-hidden="true"></div>
+  <div class="top-accent-bar"></div>
+
+  <nav class="navbar no-print" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">
+          <span class="brand-diamond"></span>
+          <span class="brand-initials">TG</span>
+        </span>
+        <span class="brand-meta">
+          <span class="brand-text">THIBAULT GINDRE</span>
+          <span class="brand-sub">ENGINEERING PORTFOLIO</span>
+        </span>
+      </a>
+      <div class="nav-links" id="navLinks"></div>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button class="lang-btn" data-lang="en" type="button">EN</button>
+        <button class="lang-btn" data-lang="fr" type="button">FR</button>
+        <button class="lang-btn" data-lang="de" type="button">DE</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top" class="container main-content">
+    <!-- Executive Sober Art Deco Hero -->
+    <section class="hero-card" id="profile">
+      <!-- Subtle Architectural Engraved Sunburst -->
+      <svg class="hero-sunburst no-print" viewBox="0 0 600 420" fill="none" aria-hidden="true">
+        <g stroke="url(#brassEngrave)" stroke-width="0.85" opacity="0.24">
+          <circle cx="485" cy="150" r="88" />
+          <circle cx="485" cy="150" r="136" />
+          <circle cx="485" cy="150" r="192" />
+          <line x1="485" y1="0" x2="485" y2="420" />
+          <line x1="240" y1="150" x2="600" y2="150" />
+          <line x1="310" y1="-25" x2="600" y2="265" />
+          <line x1="310" y1="325" x2="600" y2="35" />
+        </g>
+        <defs>
+          <linearGradient id="brassEngrave" x1="260" y1="0" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#0f223d" stop-opacity="0.18" />
+            <stop offset="0.55" stop-color="#b08a3e" stop-opacity="0.7" />
+            <stop offset="1" stop-color="#b08a3e" stop-opacity="0.15" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="deco-corner tl"></div>
+      <div class="deco-corner tr"></div>
+      <div class="deco-corner bl"></div>
+      <div class="deco-corner br"></div>
+
+      <div class="hero-grid">
+        <div class="hero-info">
+          <div class="status-badges">
+            <span class="badge badge-primary" id="badgeAvailability"></span>
+            <span class="badge badge-success" id="badgePermit"></span>
+          </div>
+
+          <h1 id="heroName">THIBAULT GINDRE</h1>
+          <div class="hero-rule">
+            <span class="rule-line"></span>
+            <span class="rule-diamond"></span>
+            <span class="rule-line short"></span>
+          </div>
+          <p class="hero-title" id="heroTitle"></p>
+          <p class="hero-location" id="heroLocation"></p>
+          <p class="hero-summary" id="heroSummary"></p>
+
+          <div class="hero-actions no-print">
+            <a id="downloadPdfBtn" class="btn btn-primary" href="assets/CV_Thibault_GINDRE_EN.pdf" download>
+              Download 1-Page CV (PDF)
+            </a>
+            <a id="emailBtn" class="btn btn-outline" href="mailto:gindre92@gmail.com">Direct Email</a>
+            <a id="linkedinBtn" class="btn btn-outline" href="https://www.linkedin.com/in/thibault-gindre/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <button id="printBtn" class="btn btn-ghost" type="button">Print A4</button>
+          </div>
+
+          <div class="contact-strip">
+            <a href="mailto:gindre92@gmail.com">gindre92@gmail.com</a>
+            <span class="sep">|</span>
+            <a href="tel:+33623992211">+33 6 23 99 22 11</a>
+            <span class="sep">|</span>
+            <a href="https://www.linkedin.com/in/thibault-gindre/" target="_blank" rel="noopener noreferrer">linkedin.com/in/thibault-gindre</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-col">
+          <div class="portrait-frame">
+            <div class="portrait-ring outer"></div>
+            <div class="portrait-ring inner"></div>
+            <img src="assets/photo-profil.jpg" alt="Thibault Gindre" class="profile-photo" />
+            <div class="portrait-tag">ENSAM &middot; KIT &middot; DLR</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-facts" id="quickFacts"></div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section-block" id="experience">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-index">SECTION I</span>
+          <h2 id="experienceTitle"></h2>
+          <p class="section-subtitle" id="experienceSubtitle"></p>
+        </div>
+        <div class="filter-pills no-print" id="expFilters" role="tablist"></div>
+      </div>
+      <div class="deco-divider"><span></span><i></i><span></span></div>
+      <div class="timeline" id="experienceList"></div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section-block" id="education">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-index">SECTION II</span>
+          <h2 id="educationTitle"></h2>
+          <p class="section-subtitle" id="educationSubtitle"></p>
+        </div>
+      </div>
+      <div class="deco-divider"><span></span><i></i><span></span></div>
+      <div class="edu-grid" id="educationList"></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section-block" id="projects">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-index">SECTION III</span>
+          <h2 id="projectsTitle"></h2>
+          <p class="section-subtitle" id="projectsSubtitle"></p>
+        </div>
+      </div>
+      <div class="deco-divider"><span></span><i></i><span></span></div>
+      <div class="projects-grid" id="projectsList"></div>
+    </section>
+
+    <!-- Interactive Skills Matrix -->
+    <section class="section-block" id="skills">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-index">SECTION IV</span>
+          <h2 id="skillsTitle"></h2>
+          <p class="section-subtitle" id="skillsSubtitle"></p>
+        </div>
+      </div>
+      <div class="deco-divider"><span></span><i></i><span></span></div>
+      <div class="skills-toolbar no-print">
+        <div class="filter-pills" id="skillFilters"></div>
+        <input type="search" id="skillSearch" class="search-input" placeholder="Search skills..." aria-label="Search skills" />
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <!-- Languages & Certifications -->
+    <section class="section-block" id="languages">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-index">SECTION V</span>
+          <h2 id="languagesTitle"></h2>
+        </div>
+      </div>
+      <div class="deco-divider"><span></span><i></i><span></span></div>
+      <div class="two-col-grid">
+        <div class="card">
+          <div class="lang-bars" id="languagesList"></div>
+        </div>
+        <div class="card">
+          <ul class="cert-list" id="certificationsList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-block contact-section" id="contact">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-index">SECTION VI</span>
+          <h2 id="contactTitle"></h2>
+          <p class="section-subtitle" id="contactSubtitle"></p>
+        </div>
+      </div>
+      <div class="deco-divider"><span></span><i></i><span></span></div>
+      <div class="contact-card" id="contactCard"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <span>THIBAULT GINDRE | SWISS ENGINEERING PORTFOLIO (EN / FR / DE)</span>
+      <span>VERIFIED CANDIDATE FACTS | STATIC EDITION</span>
+    </div>
+  </footer>
+
+  <script src="data_cv.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
