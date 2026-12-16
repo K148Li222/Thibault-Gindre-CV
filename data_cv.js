@@ -1,899 +1,1394 @@
-// Structured multilingual CV & Portfolio data strictly grounded in profile_master/candidate_facts.json
-// and official ENSAM/KIT transcripts (grades omitted). Zero em-dashes or en-dashes.
+// Verified Candidate Data for Thibault Gindre (EN / FR / DE)
+// Strictly synchronized with CV_Thibault_Gindre_1_page.pdf, CV_Thibault_Gindre_2_pages.pdf, and candidate_facts.json.
+// Zero em-dashes or en-dashes.
 
 window.CV_DATA = {
-  meta: {
-    name: "Thibault GINDRE",
-    email: "gindre92@gmail.com",
-    phone: "+33 6 23 99 22 11",
-    phoneHref: "tel:+33623992211",
-    linkedin: "https://www.linkedin.com/in/thibault-gindre/",
-    photo: "assets/photo-profil.jpg",
-    availabilityIso: "2027-03-15",
-    pdfs: {
-      en: "assets/CV_Thibault_GINDRE_EN.pdf",
-      fr: "assets/CV_Thibault_GINDRE_FR.pdf",
-      de: "assets/CV_Thibault_GINDRE_DE.pdf"
+  en: {
+    brandSub: "Engineering Portfolio",
+    nav: [
+      { href: "#experience", label: "Experience" },
+      { href: "#education", label: "Education" },
+      { href: "#projects", label: "Projects" },
+      { href: "#leadership", label: "Awards" },
+      { href: "#skills", label: "Skills" },
+      { href: "#contact", label: "Contact" }
+    ],
+    hero: {
+      availability: "Graduating March 2027 | Seeking full-time role in Switzerland",
+      permit: "EU/EFTA Citizen | Swiss Permit B eligible (no quota)",
+      title: "Mechanical, Systems & AI-Driven CAD Automation Engineer",
+      location: "KIT (M.Sc.) & Arts et Metiers ParisTech (M.Eng.) | Relocating to Switzerland",
+      summary: "Multilingual mechanical engineer, curious by nature and always pushing further. Rigorous and organized, I tackle complex problems and synthesize ideas clearly. I integrate easily into a team thanks to strong interpersonal skills. Graduating in March 2027, I am seeking a full-time role in Switzerland.",
+      pdfFile: "assets/CV_Thibault_GINDRE_EN.pdf",
+      pdfLabel: "Download 1-Page CV (EN)",
+      fullPdfFile: "assets/CV_Thibault_GINDRE_EN_2pages.pdf",
+      fullPdfLabel: "2-Page Detailed CV (EN)",
+      emailLabel: "Direct Email",
+      linkedinLabel: "LinkedIn",
+      printLabel: "Print A4"
+    },
+    quickFacts: [
+      { value: "~1,300 -> 100", label: "CAD parameters compressed via knowledge-based AI at DLR" },
+      { value: "~50 / day", label: "Car concepts explored daily by AI agents (FreeCAD & Python)" },
+      { value: "31 WVTA", label: "Vehicle approval rules checked automatically on 3D models" },
+      { value: "4 Languages", label: "French C2, English C1, German C1, Italian C1" }
+    ],
+    cadStudio: {
+      kicker: "LIVE 3D ENGINEERING VIEWPORT",
+      title: "Interactive Parametric CAD & Hardware Digital Twins",
+      subtitle: "Explore 3 live procedural 3D models inspired by my DLR thesis, CNES PERSEUS rocketry, and 5-axis CNC work. Drag to orbit in 3D and adjust parameters live.",
+      sweepBtn: "AI Agent Sweep",
+      wireframeBtn: "X-Ray / Shaded",
+      resetViewBtn: "Reset 3D View",
+      dragHint: "Drag to orbit 3D",
+      models: [
+        {
+          id: "dlr_car",
+          tabLabel: "01 / DLR AI Vehicle (WVTA)",
+          badge: "DLR & KIT Master's Thesis",
+          status: "WVTA 31/31 PASS",
+          caption: "Knowledge-based parametric vehicle shell with real-time battery and H2 tank packaging refit.",
+          param1Label: "Aero Roofline & Camber",
+          param2Label: "Wheelbase & H2 Packaging",
+          hudLabels: [
+            { key: "Active Inputs", val: "100 -> ~1,300 derived" },
+            { key: "H2 + Battery Fit", val: "Refitted in real time" },
+            { key: "WVTA Rules", val: "31 / 31 PASS" }
+          ]
+        },
+        {
+          id: "pintle_injector",
+          tabLabel: "02 / Rocket Pintle Injector",
+          badge: "CNES PERSEUS & Latitude",
+          status: "COAXIAL FLOW OK",
+          caption: "270-degree cutaway rocket combustion chamber with coaxial pintle injector spray dynamics.",
+          param1Label: "Pintle Stroke / Annular Gap",
+          param2Label: "Nozzle Expansion & Swirl",
+          hudLabels: [
+            { key: "Architecture", val: "Coaxial Pintle (DFM)" },
+            { key: "Propellant Flow", val: "Swirl + Axial Jet" },
+            { key: "Campaigns", val: "PERSEUS & Test Bench" }
+          ]
+        },
+        {
+          id: "cnc_5axis",
+          tabLabel: "03 / 5-Axis CNC Toolpath",
+          badge: "Fusion 360 & PowerMill CAM",
+          status: "COLLISION CLEAR",
+          caption: "Twisted freeform helical surface with live 5-axis tool orientation vector along surface normals.",
+          param1Label: "Helical Twist Pitch",
+          param2Label: "Profile Fluting Depth",
+          hudLabels: [
+            { key: "Kinematics", val: "Simultaneous 5-Axis" },
+            { key: "Surface", val: "Twisted Freeform Spline" },
+            { key: "Collision Check", val: "Verified Clear" }
+          ]
+        }
+      ]
+    },
+    sections: {
+      experienceTitle: "Professional Experience",
+      experienceSubtitle: "Applied aerospace & automotive R&D, rocket engine test benches, and industrial performance engineering.",
+      educationTitle: "Education",
+      educationSubtitle: "Franco-German double Master's degree in Mechanical & Industrial Engineering.",
+      projectsTitle: "Engineering Projects",
+      projectsSubtitle: "8 hands-on projects across Mechanical Design & Manufacturing, AI & Automation, and Robotics. Click any card to inspect details.",
+      leadershipTitle: "Awards, Contests & Leadership",
+      leadershipSubtitle: "Hackathon podiums, aerospace student leadership, safety operations, and long-term scouting commitment.",
+      awardsHeading: "Awards & Contests",
+      volunteeringHeading: "Leadership & Volunteering",
+      skillsTitle: "Skills & Toolchain",
+      skillsSubtitle: "CAD/PLM, mechanical design & simulation, manufacturing, software, and AI workflows.",
+      skillSearchPlaceholder: "Filter CATIA, Siemens NX, Python, FreeCAD, Ollama...",
+      languagesTitle: "Languages, Certifications & Interests",
+      langCardTitle: "Languages (CEFR)",
+      certCardTitle: "Certifications & Credentials",
+      interestsCardTitle: "Interests, Sports & Arts"
+    },
+    expFilters: [
+      { id: "all", label: "All" },
+      { id: "cad_ai", label: "AI & CAD Automation" },
+      { id: "testing", label: "Test Benches" },
+      { id: "industrial", label: "Industrial & Data" }
+    ],
+    experiences: [
+      {
+        categories: ["cad_ai"],
+        role: "Master's Thesis - AI-Driven Design Engineer",
+        company: "German Aerospace Center (DLR) & KIT",
+        sector: "Space industry",
+        period: "Sep 2026 - Mar 2027",
+        location: "Stuttgart, Germany",
+        bullets: [
+          "Build a knowledge-based AI system in Python and FreeCAD, compliant with 11 ISO, SAE and UN ECE standards.",
+          "Cut the inputs defining a car concept from ~1,300 to ~100 parameters, letting the design rules derive the rest.",
+          "Explore ~50 car shapes a day with AI agents, each with its battery and hydrogen tank packaging refitted.",
+          "Catch approval issues at concept stage by checking the 3D model against 31 WVTA vehicle approval rules."
+        ],
+        tags: ["Python", "FreeCAD", "AI Agents", "Parametric CAD", "ISO / SAE / UN ECE", "WVTA"]
+      },
+      {
+        categories: ["testing"],
+        role: "Internship - Test Bench Engineer",
+        company: "Latitude",
+        sector: "Space industry",
+        period: "Aug 2025 - Oct 2025",
+        location: "Reims, France",
+        bullets: [
+          "Assembled, wired and pressure-tested fluid and pneumatic lines for rocket engine test benches.",
+          "Instrumented benches with pressure, temperature and flow sensors for real-time bench monitoring.",
+          "Traced bench failures to root cause on site and raised issue reports for the design team.",
+          "Standardized how benches were assembled and maintained, through quality control."
+        ],
+        tags: ["Rocket Test Benches", "High/Low Pressure Fluids", "Pneumatics", "Sensors", "Root Cause Analysis", "Quality Control"]
+      },
+      {
+        categories: ["industrial"],
+        role: "Internship - Industrial Performance Engineer",
+        company: "Latitude",
+        sector: "Space industry",
+        period: "Sep 2024 - Jan 2025",
+        location: "Reims, France",
+        bullets: [
+          "Built cross-department tracking tools in Power BI, exposing bottlenecks in joint team reviews.",
+          "Deployed project and production management software to plan tasks and track manufacturing progress.",
+          "Automated financial reporting for investors with Power Query, cutting prep from ~2 days to ~2 hours.",
+          "Analyzed payroll and turnover in a ~150-person scale-up through dashboards, flagging cost drifts."
+        ],
+        tags: ["Power BI", "Power Query", "Production Planning", "KPI Dashboards", "Scale-up Operations"]
+      }
+    ],
+    education: [
+      {
+        school: "Karlsruhe Institute of Technology (KIT)",
+        degree: "Master of Science (M.Sc.) - Mechanical Engineering",
+        period: "Sep 2024 - Mar 2027",
+        location: "Karlsruhe, Germany",
+        summary: "Franco-German double Master's degree combining microsystems, engineering data science, safety engineering, and global production.",
+        courses: [
+          "Modeling, Simulation and Design",
+          "Engineering Data Science",
+          "Mathematical Methods",
+          "Microsystem Design and Manufacturing",
+          "Nanotechnology",
+          "Safety Engineering",
+          "Global Production",
+          "Supply Chain",
+          "Intralogistics",
+          "Warehousing"
+        ]
+      },
+      {
+        school: "Arts et Metiers ParisTech (ENSAM)",
+        degree: "Master of Engineering (M.Eng.) - Mechanical & Industrial Engineering",
+        period: "Sep 2022 - Mar 2027",
+        location: "Lille & Paris, France",
+        summary: "Broad French engineering curriculum centered on mechanical design, FEA, manufacturing processes, automation, and industrial management.",
+        courses: [
+          "Product Design",
+          "CAD & System Design",
+          "Finite Element Analysis",
+          "Solid Mechanics",
+          "Materials Science",
+          "Additive Manufacturing",
+          "Electronics & Automation",
+          "Computer Science",
+          "Thermodynamics",
+          "Fluid Mechanics",
+          "Management"
+        ]
+      },
+      {
+        compact: true,
+        school: "Lycee Marie Curie",
+        degree: "CPGE Physique & Technologie (PT) - Preparatory Classes for Engineering Grandes Ecoles",
+        period: "Sep 2019 - Jul 2022",
+        location: "Nogent-sur-Oise (Oise), France",
+        summary: "Intensive two-year foundation in mathematics, physics, industrial engineering sciences, and mechanical design.",
+        courses: []
+      }
+    ],
+    projectFilters: [
+      { id: "all", label: "All (8)" },
+      { id: "mechanical", label: "Mechanical & CAM" },
+      { id: "ai_software", label: "AI & Automation" },
+      { id: "robotics", label: "Studies & Robotics" }
+    ],
+    projects: [
+      {
+        category: "mechanical",
+        categoryLabel: "Mechanical Design & Manufacturing",
+        title: "Reduced-scale steam boiler build - Arts et Metiers ParisTech",
+        subtitle: "CAD/CAM, machining & project treasury",
+        period: "Sep 2023 - Dec 2026",
+        bullets: [
+          "Modeled the boiler and its steel support frame in Onshape as the class graduation piece.",
+          "Managed budget and procurement, and machined hand-cast foundry parts with CATIA V5 and PowerMill."
+        ],
+        tags: ["Onshape", "CATIA V5", "PowerMill CAM", "Foundry", "Budget & Procurement"]
+      },
+      {
+        category: "mechanical",
+        categoryLabel: "Mechanical Design & Manufacturing",
+        title: "Automated medication dispenser - KIT",
+        subtitle: "Product development & electromechanical design",
+        period: "Oct 2025 - Mar 2026",
+        bullets: [
+          "Designed and built a working prototype in 6 months, from 3D CAD assemblies to rapid prototyping.",
+          "Turned user and safety requirements into electromechanical actuation, validated on a demonstrator."
+        ],
+        tags: ["3D CAD", "Rapid Prototyping", "Electromechanical", "Safety Requirements"]
+      },
+      {
+        category: "mechanical",
+        categoryLabel: "Mechanical Design & Manufacturing",
+        title: "Twisted wooden cane - Arts et Metiers ParisTech",
+        subtitle: "Freeform CAD & 5-axis machining",
+        period: "Mar 2023 - Jun 2023",
+        bullets: [
+          "Modeled the cane's twisted shape in Fusion 360 as a gift for a professor with a disability.",
+          "Programmed the 5-axis CNC toolpaths needed to machine it."
+        ],
+        tags: ["Fusion 360", "Freeform CAD", "5-Axis CNC", "CAM"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "AI, Software & Automation",
+        title: "Self-hosted AI lab - Personal project",
+        subtitle: "AI-driven development & local models",
+        period: "Sep 2025 - Dec 2026",
+        bullets: [
+          "Set up a private cloud running local LLMs with Ollama, keeping engineering code and data on-site.",
+          "Used AI coding agents on local models to build and test Python engineering tools faster."
+        ],
+        tags: ["Ollama", "Local LLMs", "AI Coding Agents", "Python", "Private Cloud"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "AI, Software & Automation",
+        title: "Industrial line monitoring system - Arts et Metiers ParisTech",
+        subtitle: "Sensors, embedded C/C++ & SQL",
+        period: "Sep 2024 - Jun 2025",
+        bullets: [
+          "Connected sensors, Arduino C/C++ boards and an SQL database server into one end-to-end data chain.",
+          "Displayed live cycle times and anomalies in a web dashboard for real-time production tracking."
+        ],
+        tags: ["Arduino C/C++", "Sensors", "SQL", "Web Dashboard", "IoT"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "AI, Software & Automation",
+        title: "Optimization & machine learning solvers - Arts et Metiers ParisTech",
+        subtitle: "Python, NumPy & robot vision",
+        period: "Sep 2022 - Jan 2023",
+        bullets: [
+          "Coded constrained optimization and regression algorithms from scratch in Python and NumPy.",
+          "Trained KNN object recognition on camera images to guide a robot arm picking parts on a production line."
+        ],
+        tags: ["Python", "NumPy", "Constrained Optimization", "KNN Vision", "Robotics"]
+      },
+      {
+        category: "robotics",
+        categoryLabel: "Engineering Studies & Robotics",
+        title: "Colossus firefighting robot study - Academic project",
+        subtitle: "Battery, belt & pump sizing",
+        period: "Sep 2021 - Jun 2022",
+        bullets: [
+          "Sized the batteries, belt forces and water pump of the robot used in the Notre-Dame fire.",
+          "Estimated the pump power needed to reach the ~45 m roof of the cathedral."
+        ],
+        tags: ["Hydraulics", "Power Sizing", "Mechanical Transmission", "Batteries"]
+      },
+      {
+        category: "robotics",
+        categoryLabel: "Engineering Studies & Robotics",
+        title: "Low-altitude measurement drone - Academic project",
+        subtitle: "Flight mechanics & wing optimization",
+        period: "Sep 2020 - Jun 2021",
+        bullets: [
+          "Modeled the drone's flight with equations of motion and wing lift calculations.",
+          "Optimized the wing shape by solving the lift equations numerically."
+        ],
+        tags: ["Aerodynamics", "Flight Mechanics", "Numerical Optimization", "UAV"]
+      }
+    ],
+    awards: [
+      {
+        title: "AMJE Defense Hackathon",
+        rank: "2nd / 41 teams",
+        period: "Oct 2025 - Nov 2025",
+        bullets: [
+          "Reached the final against Centrale Lyon and ENS Paris-Saclay on reindustrializing France's defense industry.",
+          "Tackled challenges from ALTEN and the Arts et Metiers Foundation on digital twins and defense production."
+        ]
+      },
+      {
+        title: "Gadz'athon Hackathon",
+        rank: "1st / 30 teams",
+        period: "Jun 2024",
+        bullets: [
+          "Won first prize by designing a repair-and-reuse workshop for companies, pitching it to industry sponsors.",
+          "Solved a real company problem in 3 days, with partners such as Alstom, EDF, Hermes and L'Oreal."
+        ]
+      },
+      {
+        title: "French Robotics Cup",
+        rank: "~50 teams",
+        period: "Sep 2014 - May 2015",
+        bullets: [
+          "Competed with a robot against ~50 school, university and club teams in head-to-head timed matches.",
+          "Helped design and program a semi-autonomous robot handling cups, clapperboards and stairs."
+        ]
+      }
+    ],
+    leadership: [
+      {
+        org: "Scouts d'Europe",
+        role: "Scout Leader (CEP1-certified)",
+        period: "Sep 2008 - Dec 2026",
+        bullets: [
+          "Led a 24-child scout pack, managing weekly activities and camps as a CEP1-certified leader.",
+          "Spent 18 years in Scouts Unitaires de France, including 3 as leader and 2 as clan treasurer."
+        ]
+      },
+      {
+        org: "Gadz'Space - Arts et Metiers ParisTech",
+        role: "Vice President - Student Aerospace Association",
+        period: "Jan 2023 - Sep 2024",
+        bullets: [
+          "Co-led the association, coordinating student teams in the CNES CSpace and PERSEUS rocket programs.",
+          "Redesigned and machined a coaxial pintle injector for a PERSEUS experimental rocket, applying DFM."
+        ]
+      },
+      {
+        org: "AEG - Arts et Metiers ParisTech",
+        role: "Safety Manager - Student Gala",
+        period: "Sep 2023 - Jun 2024",
+        bullets: [
+          "Led safety for a 3,000-guest gala over 6 months, from site layout to safety equipment and certification.",
+          "Managed student safety teams, guards and subcontractors, working with firefighters and city hall."
+        ]
+      },
+      {
+        org: "Fondation La main a la pate",
+        role: "Science Outreach Volunteer",
+        period: "Sep 2022 - Jun 2023",
+        bullets: [
+          "Led hands-on science workshops in kindergarten classes, introducing physics and mechanics.",
+          "Designed simple experiments such as friction-powered cars and a light-play magic box."
+        ]
+      }
+    ],
+    skillFilters: [
+      { id: "all", label: "All" },
+      { id: "cad_plm", label: "CAD & PLM" },
+      { id: "design", label: "Design & CAE" },
+      { id: "manufacturing", label: "Manufacturing" },
+      { id: "software_ai", label: "Software & AI" }
+    ],
+    skillGroups: [
+      {
+        id: "cad_plm",
+        title: "CAD & PLM",
+        items: [
+          { name: "CATIA V5 (Solid, Surface, Parts)", core: true },
+          { name: "Siemens NX", core: true },
+          { name: "Teamcenter", core: true },
+          { name: "3DEXPERIENCE", core: true },
+          { name: "FreeCAD", core: true },
+          { name: "Fusion 360", core: false },
+          { name: "Onshape", core: false }
+        ]
+      },
+      {
+        id: "design",
+        title: "Design & Simulation",
+        items: [
+          { name: "Parametric CAD", core: true },
+          { name: "CAD automation & validation", core: true },
+          { name: "GD&T / ISO GPS", core: true },
+          { name: "Abaqus FEA", core: false },
+          { name: "MATLAB / Simulink", core: false }
+        ]
+      },
+      {
+        id: "manufacturing",
+        title: "Manufacturing & Hardware",
+        items: [
+          { name: "PowerMill CAM", core: true },
+          { name: "Fusion 360 CAM", core: true },
+          { name: "5-axis CNC machining", core: false },
+          { name: "Sheet metal", core: false },
+          { name: "KiCad PCB design", core: false },
+          { name: "CES EduPack", core: false }
+        ]
+      },
+      {
+        id: "software_ai",
+        title: "Software, Data & AI",
+        items: [
+          { name: "Python", core: true },
+          { name: "LLM workflows", core: true },
+          { name: "AI coding agents", core: true },
+          { name: "Ollama (Local LLMs)", core: true },
+          { name: "C / C++", core: false },
+          { name: "SQL", core: false },
+          { name: "Git / GitLab CI/CD", core: true },
+          { name: "Power BI & Power Query", core: true }
+        ]
+      }
+    ],
+    languages: [
+      { name: "French", level: "C2 - Native", pct: 100 },
+      { name: "English", level: "C1 - TOEIC", pct: 92 },
+      { name: "German", level: "C1 - TestDaF (KIT & DLR)", pct: 90 },
+      { name: "Italian", level: "C1 - Fluent", pct: 86 }
+    ],
+    certifications: [
+      "TOEIC (Certified English C1)",
+      "TestDaF (Certified German C1)",
+      "PSC1 & EPI (First Aid & Fire Safety)",
+      "Driving license (Category B)",
+      "EU/EFTA Citizen - Swiss Permit B eligible without quota"
+    ],
+    interests: {
+      domainsLabel: "Engineering & Domains",
+      domains: ["Rocketry", "Robotics", "AI", "Technology", "Industrial sovereignty", "Finance & entrepreneurship", "Economic news", "Reading"],
+      sportsLabel: "Sports & Arts",
+      sports: ["Judo", "Running", "Cycling", "Swimming", "Chess", "Improv theater"]
+    },
+    contact: {
+      title: "Available from March 2027 across Switzerland",
+      body: "Open to full-time roles in Mechanical Design, R&D, CAD Automation, Robotics, Industrial or Product Engineering in Zurich, Vaud, Geneva, Basel, Zug, Neuchatel, or Bern.",
+      primaryBtn: "Send an Email",
+      secondaryBtn: "Connect on LinkedIn",
+      cvBtn: "Download 1-Page CV"
     }
   },
-  locales: {
-    en: {
-      pageTitle: "Thibault Gindre | Mechanical, Systems & CAD Automation Engineer",
-      nav: {
-        summary: "Profile",
-        experience: "Experience",
-        education: "Education",
-        projects: "Projects",
-        skills: "Skills",
-        contact: "Contact"
-      },
-      hero: {
-        badgeAvailability: "Available Full-Time from March 15, 2027 (Mid-March 2027)",
-        badgePermit: "EU/EFTA Citizen (Eligible for Swiss B Permit, No Quota)",
-        location: "Stuttgart, Germany (DLR) / Paris, France | Open across Switzerland",
-        downloadPdf: "Download 1-Page CV (EN PDF)",
-        printBtn: "Print A4",
-        contactBtn: "Direct Email",
-        titlesByFilter: {
-          all: "Mechanical, Systems & CAD Automation Engineer (M.Sc. / Dipl.-Ing.)",
-          cad: "CAD Automation, Parametric Engineering & MDAO Engineer (M.Sc. / Dipl.-Ing.)",
-          testing: "Test Bench, Fluidic Systems & Quality Engineer (M.Sc. / Dipl.-Ing.)",
-          production: "Industrialization, Operations & Process Automation Engineer (M.Sc. / Dipl.-Ing.)"
-        },
-        summary:
-          "Franco-German double-degree engineer in Mechanical and Industrial Engineering (Arts et Métiers ParisTech and Karlsruhe Institute of Technology), completing my Master's thesis in Python and CAD automation at the German Aerospace Center (DLR) in Stuttgart. I combine automated parametric CAD/MDAO development (CVeCS) with hands-on aerospace test campaigns (fluid system installation, high- and low-pressure engine and turbopump testing, quality inspections) and cross-factory operations and financial automation at LATITUDE Aerospace. Fluent in French, English (C1), German (C1), and Italian, I am seeking a permanent full-time position (80% to 100%) in Switzerland from mid-March 2027.",
-        quickFacts: [
-          { label: "Target Contract", value: "Permanent (CDI), 80% - 100%" },
-          { label: "Start Date", value: "March 15, 2027 (no blocking notice)" },
-          { label: "Swiss Mobility", value: "ZH, VD, BS, ZG, NE, GE, BE, GR, VS, SG" },
-          { label: "Languages", value: "FR (Native), EN (C1), DE (C1), IT (Fluent)" }
-        ]
-      },
-      sections: {
-        experienceTitle: "Professional Experience",
-        experienceSubtitle: "Filter by engineering focus to highlight relevant achievements and adapt the executive headline.",
-        educationTitle: "Education & Double Degree",
-        educationSubtitle: "Franco-German engineering curriculum combining Arts et Métiers mechanical rigor and KIT Master specializations.",
-        projectsTitle: "Engineering Projects & Leadership",
-        projectsSubtitle: "Click any card to inspect the technical context, architecture, tools used, and concrete outcomes.",
-        skillsTitle: "Interactive Skills & Tools Matrix",
-        skillsSubtitle: "Filter by domain or search for a specific CAD tool, programming language, or laboratory skill.",
-        languagesTitle: "Languages & Certifications",
-        contactTitle: "Recruiter & Hiring Manager Contact",
-        contactSubtitle: "Direct access for Swiss HR teams and technical leads. No relocation sponsorship or permit quota required."
-      },
-      filters: [
-        { id: "all", label: "All" },
-        { id: "cad", label: "CAD Automation & AI" },
-        { id: "testing", label: "Testing & Field" },
-        { id: "production", label: "Operations & Production" }
-      ],
-      experiences: [
-        {
-          id: "dlr",
-          role: "Master's Thesis Researcher - Python & CAD Automation (CVeCS)",
-          org: "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
-          period: "09/2026 - 03/2027",
-          location: "Stuttgart, Germany",
-          categories: ["cad"],
-          tags: ["Python", "FreeCAD", "CATIA V5", "MDAO", "ISO/SAE/UN ECE", "LLM Workflows"],
-          summary: "Automated exterior vehicle surface generation, MDAO interface compression, and regulatory compliance checking.",
-          bullets: [
-            "Developed a Python and FreeCAD application (CVeCS) alongside parametric CATIA V5/FreeCAD workflows automating vehicle exterior surface generation for design teams.",
-            "Reduced MDAO interface complexity from N(N-1) to 2N (10 interfaces instead of 20 across 5 disciplines) and compressed dimensionality by 15x to 20x (35 parameters vs. ~1,300).",
-            "Automated regulatory verification (22 rules across 9 ISO, SAE, and UN ECE standards), guaranteeing 100% compliant geometry on first generation in seconds, while exploring LLM-assisted geometry workflows."
-          ]
-        },
-        {
-          id: "latitude-tests",
-          role: "Test & Fluidic Integration Engineering Intern (TITAN Department)",
-          org: "LATITUDE Aerospace",
-          period: "07/2025 - 10/2025",
-          location: "Reims, France",
-          categories: ["testing"],
-          tags: ["Fluidic Systems", "New Test Benches", "High/Low Pressure", "Engine & Turbopump Tests", "Quality Inspections"],
-          summary: "Installation of fluidic networks for new test benches, high- and low-pressure engine/turbopump test campaigns, and quality inspections.",
-          bullets: [
-            "Installed fluidic systems on new test benches and contributed to test bench assembly and corrective adjustments.",
-            "Participated in high- and low-pressure engine and turbopump test campaigns for micro-launcher propulsion hardware.",
-            "Carried out post-installation quality inspections and measurement records on fluidic network equipment."
-          ]
-        },
-        {
-          id: "latitude-finance",
-          role: "Assistant Engineer Intern - Finance Department & Cross-Factory Tooling",
-          org: "LATITUDE Aerospace",
-          period: "09/2024 - 01/2025",
-          location: "Reims, France",
-          categories: ["production", "cad"],
-          tags: ["Offolio", "Power BI", "Power Query", "Financial Automation", "Factory Gantt", "BOM"],
-          summary: "Financial statement automation and deployment of the cross-departmental factory planning tool Offolio.",
-          bullets: [
-            "Developed automation tools in Power BI and Power Query for annual financial statements and operations, finance, accounting, and HR tracking.",
-            "Built and deployed Offolio, a cross-departmental tool designed to unify Gantt schedules and team objectives across the factory.",
-            "Supported supplier order follow-up and bills of materials (BOM) conformity coordination."
-          ]
-        }
-      ],
-      education: [
-        {
-          school: "Karlsruhe Institute of Technology (KIT)",
-          tag: "Double Degree · M.Sc.",
-          degree: "Master of Science (M.Sc.) in Mechanical Engineering (Maschinenbau)",
-          period: "09/2024 - 03/2027",
-          location: "Karlsruhe, Germany",
-          layout: "pillar",
-          modules: [
-            {
-              title: "Microsystems Specialization (Mikrosystemtechnik)",
-              items: ["Microsystem Technology", "Microsystem Fabrication Processes", "Nanotechnology", "Bionics", "Product Development (Jungunternehmer)"]
-            },
-            {
-              title: "Supply Chain Specialization",
-              items: ["Logistics & Supply Chain Management", "Global Logistics", "Energy-Efficient Intralogistics", "Warehousing & Distribution", "Safety Engineering (CE / ISO 12100)"]
-            },
-            {
-              title: "Master Core & Electives",
-              items: ["Data Science in Mechanical Engineering", "Modeling, Simulation & Design", "Mathematical Methods", "Lab Practical", "Global Production", "Economics & Law"]
-            }
-          ]
-        },
-        {
-          school: "Arts et Métiers ParisTech (ENSAM)",
-          tag: "Double Degree · Dipl.-Ing.",
-          degree: "Diplôme d'Ingénieur Généraliste (M.Sc. / Swiss HES Equivalent)",
-          period: "09/2022 - 07/2025",
-          location: "Lille & Paris, France",
-          layout: "pillar",
-          modules: [
-            {
-              title: "Product & System Design",
-              items: ["Mechanical Design (CAD/CAE/CAM)", "ISO GPS / GD&T", "DFM / DFA", "System Engineering"]
-            },
-            {
-              title: "Manufacturing & Industrialization",
-              items: ["CNC Machining", "Sheet Metal", "Plastic Injection", "Industrialization Methods"]
-            },
-            {
-              title: "Engineering Sciences & Management",
-              items: ["Solid Mechanics", "Materials Science", "Energy & Fluid Mechanics", "Electrical Engineering", "Applied Math & CS", "Industrial & Human Organization"]
-            }
-          ]
-        },
-        {
-          school: "Lycée Marie Curie",
-          tag: "Foundation · CPGE PT",
-          degree: "Preparatory Classes for Engineering Schools (CPGE - Physics & Technology)",
-          period: "09/2019 - 07/2022",
-          location: "Nogent-sur-Oise (Oise), France",
-          layout: "foundation",
-          modules: [
-            {
-              title: "Core Intensive Curriculum",
-              items: ["Mathematics", "Physics", "Mechanics", "Industrial Engineering Sciences", "Mechanical Design"]
-            }
-          ]
-        }
-      ],
-      projectLabels: {
-        expand: "View technical details",
-        collapse: "Hide details",
-        context: "Context",
-        architecture: "Technical Scope & Work",
-        tools: "Tools & Stack",
-        outcome: "Key Outcomes"
-      },
-      projects: [
-        {
-          id: "jungunternehmer",
-          title: "Automated Medication Dispenser Prototype (Jungunternehmer)",
-          org: "Karlsruhe Institute of Technology (KIT)",
-          period: "10/2024 - 03/2025",
-          badge: "Microsystems & Prototyping",
-          summary: "Six-month team development of a functional electromechanical demonstrator supervised by Prof. Dario Mager.",
-          context: "Completed within the KIT module Mikrosystemproduktentwicklung für junge Unternehmer to take an automated dispensing device from requirements to validated hardware.",
-          architecture: "End-to-end mechanical and electromechanical design covering 3D CAD assemblies, actuation integration, rapid prototyping iterations, and functional validation testing.",
-          tools: ["3D CAD", "Electromechanics", "Rapid Prototyping", "3D Printing", "Validation Testing"],
-          outcome: "Delivered a working physical demonstrator in six months under Prof. Dario Mager's supervision."
-        },
-        {
-          id: "pintle-perseus",
-          title: "Pintle Injector Project - PERSEUS Experimental Rocket",
-          org: "ENSAM x CNES (Faculty-Supervised Academic Project)",
-          period: "2023 - 2024",
-          badge: "Propulsion & Aerospace",
-          summary: "Faculty-supervised ENSAM engineering project contributing to the joint ENSAM and CNES PERSEUS rocket program.",
-          context: "Academic engineering project supervised directly by Arts et Métiers professors within the national PERSEUS launcher initiative led by the school and the French Space Agency (CNES).",
-          architecture: "Technical study and mechanical design work focused on the Pintle injector architecture for the PERSEUS experimental rocket.",
-          tools: ["Mechanical Design", "Fluid Mechanics", "CAD", "Propulsion Engineering", "CNES Standards"],
-          outcome: "Contributed a faculty-reviewed Pintle injector engineering study to the ENSAM x CNES PERSEUS program."
-        },
-        {
-          id: "gadzspace",
-          title: "Vice President of Gadz'Space (C'Space Student Competition)",
-          org: "Gadz'Space Student Association (ENSAM Lille)",
-          period: "2022 - 2024",
-          badge: "Aerospace Association",
-          summary: "Vice President coordinating the student association registered for the CNES C'Space competition through the preliminary plans phase.",
-          context: "Independent student rocketry association registered for the national C'Space campaign, separate from the faculty-supervised ENSAM/CNES PERSEUS Pintle project.",
-          architecture: "Coordinated student team planning, organization, and preliminary rocket technical plans (stopped at the preliminary plans stage before final manufacturing).",
-          tools: ["Team Coordination", "Preliminary Design Plans", "Project Planning"],
-          outcome: "Structured the student team and produced preliminary plans for the C'Space competition entry."
-        },
-        {
-          id: "optimization",
-          title: "Constrained Numerical Optimization & Machine Learning from Scratch",
-          org: "Arts et Métiers ParisTech (ENSAM)",
-          period: "2022 - 2025",
-          badge: "Scientific Python & Data",
-          summary: "Implementation of constrained optimization solvers and KNN classifiers directly in Python and NumPy.",
-          context: "Applied mathematics and scientific computing coursework focused on algorithm convergence, numerical stability, and constraint handling from first principles.",
-          architecture: "Coded Projected Gradient Descent, primal-dual Uzawa Lagrangian solvers, Golden-section line search, least-squares regression on noisy signals, and k-Nearest Neighbors (KNN) classifiers.",
-          tools: ["Python", "NumPy", "Matplotlib", "Constrained Optimization", "KNN", "Least-Squares"],
-          outcome: "Built modular, transparent solvers for constrained engineering optimization and noisy experimental data."
-        },
-        {
-          id: "iot",
-          title: "Real-Time Swarm IoT Industrial Production Line Monitoring",
-          org: "Arts et Métiers ParisTech (ENSAM)",
-          period: "2023 - 2024",
-          badge: "Embedded Systems & IoT",
-          summary: "End-to-end hardware-to-web demonstrator connecting physical sensors, Arduino C/C++, SQL, and live visualization.",
-          context: "Industry 4.0 engineering project capturing real-time production line sensor data across a distributed setup.",
-          architecture: "Interfaced physical sensors with C/C++ microcontrollers (Arduino), logged structured measurements into a relational SQL database, and built a real-time web monitoring interface.",
-          tools: ["C/C++", "Arduino", "Physical Sensors", "SQL Database", "Web Monitoring"],
-          outcome: "Delivered a working end-to-end telemetry loop from shop-floor sensors to live dashboards."
-        },
-        {
-          id: "safety-leadership",
-          title: "Safety & Operations Lead (3,000 Guests), Robotics & Leadership",
-          org: "AEG ENSAM Lille, AMJE Defense Hackathon, Aristée & Scouting",
-          period: "2022 - Ongoing",
-          badge: "Operations & Leadership",
-          summary: "Safety specifications for 3,000-guest galas (Siemens, Socotec, SDIS 59), 2nd place AMJE Defense Hackathon, Robotics, and Scouting.",
-          context: "High-accountability operational leadership, technical hackathons, and long-term community engagement.",
-          architecture: "Authored fire and safety specifications for Nuit des Fignoss and Nuit de l'Exance (3,000 guests), coordinating Siemens, Socotec, Alpes Contrôle, City of Lille, and SDIS 59; competed in Coupe de France de Robotique; co-founded Aristée; led Scouting for 16 years (5 yrs leader, 2 yrs treasurer); Theater Improv Club President; private tutor (Academia, Alveus); 8 years Judo.",
-          tools: ["Safety & Risk Management", "Institutional Coordination", "Robotics", "PSC1 & EPI"],
-          outcome: "Delivered zero-incident 3,000-guest events and earned 2nd place at the AMJE Defense Hackathon."
-        }
-      ],
-      skillCategories: [
-        { id: "all", label: "All Domains" },
-        { id: "cad", label: "CAD / CAE / CAM & PLM" },
-        { id: "code", label: "Code, Data & Operations" },
-        { id: "hardware", label: "Fluidics, Testing & Manufacturing" }
-      ],
-      skillSearchPlaceholder: "Search a tool or skill (e.g. CATIA, Python, FreeCAD, Offolio, Abaqus, SQL)...",
-      skills: [
-        { name: "CATIA V5 (Part, Surface, Assembly, Kinematics)", category: "cad", proof: "DLR Stuttgart & ENSAM" },
-        { name: "FreeCAD & Python Parametric CAD / MDAO (CVeCS)", category: "cad", proof: "DLR Stuttgart" },
-        { name: "Dassault Systèmes 3DEXPERIENCE (CAD & PLM)", category: "cad", proof: "ENSAM" },
-        { name: "OnShape & AutoCAD", category: "cad", proof: "ENSAM & Projects" },
-        { name: "Abaqus (FEA) & Modeling / Simulation", category: "cad", proof: "ENSAM & KIT" },
-        { name: "PowerMill (CAM)", category: "cad", proof: "ENSAM" },
-        { name: "KiCad & CES EduPack", category: "cad", proof: "ENSAM & KIT" },
-        { name: "ISO GPS / GD&T & DFM/DFA", category: "cad", proof: "ENSAM" },
-        { name: "Python (NumPy, Matplotlib, Data Science, CAD & LLM)", category: "code", proof: "DLR, KIT & ENSAM" },
-        { name: "Constrained Numerical Optimization & KNN", category: "code", proof: "ENSAM" },
-        { name: "Power BI, Power Query & Financial Automation", category: "code", proof: "LATITUDE Aerospace (Finance)" },
-        { name: "Offolio (Cross-Factory Gantt & Objectives Tool)", category: "code", proof: "LATITUDE Aerospace" },
-        { name: "C/C++ (Arduino Sensor Acquisition)", category: "code", proof: "ENSAM IoT Project" },
-        { name: "MATLAB / Simulink", category: "code", proof: "ENSAM & KIT" },
-        { name: "SQL & Real-Time Monitoring", category: "code", proof: "ENSAM IoT Project" },
-        { name: "Git / GitLab", category: "code", proof: "DLR & Projects" },
-        { name: "Fluidic System Installation for New Test Benches", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "High/Low Pressure Engine & Turbopump Test Campaigns", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Post-Installation Quality Inspections & Bench Corrections", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Microsystems, Fabrication, Nanotechnology & Bionics", category: "hardware", proof: "KIT Specialization" },
-        { name: "Supply Chain, Global Production & Intralogistics", category: "hardware", proof: "KIT Specialization" },
-        { name: "CNC Machining, Sheet Metal, Injection & 3D Printing", category: "hardware", proof: "ENSAM & KIT" },
-        { name: "Machine & Technical Safety (CE / ISO 12100)", category: "hardware", proof: "KIT Sicherheitstechnik" }
-      ],
-      languages: [
-        { name: "French", level: "Native", pct: 100 },
-        { name: "English", level: "Fluent (C1)", pct: 92 },
-        { name: "German", level: "Fluent / Professional (C1, KIT & DLR in Germany)", pct: 92 },
-        { name: "Italian", level: "Fluent", pct: 88 }
-      ],
-      certifications: [
-        "Driving License (Category B)",
-        "First Aid Certification (PSC1)",
-        "Fire Safety First Responder (EPI)"
-      ],
-      contactCard: {
-        readyTitle: "Ready for Switzerland from March 15, 2027",
-        readyText: "French citizen (EU/EFTA), directly eligible for a Swiss B Permit under the Free Movement of Persons Agreement, with no visa sponsorship or quota required. Available for technical interviews in English, German (C1), or French.",
-        addressLabel: "Official Address",
-        addressValue: "Place Jules Renard, 75017 Paris, France (Currently based in Stuttgart, Germany for DLR thesis)",
-        salaryLabel: "Target Activity",
-        salaryValue: "80% - 100% Permanent Contract (CDI)"
-      }
-    },
 
-    fr: {
-      pageTitle: "Thibault Gindre | Ingénieur Mécanique, Systèmes & Automatisation CAO",
-      nav: {
-        summary: "Profil",
-        experience: "Expériences",
-        education: "Formation",
-        projects: "Projets",
-        skills: "Compétences",
-        contact: "Contact"
-      },
-      hero: {
-        badgeAvailability: "Disponible à 100 % dès le 15 mars 2027 (mi-mars 2027)",
-        badgePermit: "Citoyen UE/AELE (Éligible Permis B Suisse sans quota)",
-        location: "Stuttgart, Allemagne (DLR) / Paris, France | Mobile dans toute la Suisse",
-        downloadPdf: "Télécharger le CV 1 page (PDF FR)",
-        printBtn: "Imprimer A4",
-        contactBtn: "Email direct",
-        titlesByFilter: {
-          all: "Ingénieur Génie Mécanique, Systèmes & Automatisation CAO (M.Sc. / Dipl.-Ing.)",
-          cad: "Ingénieur Automatisation CAO, Ingénierie Paramétrique & MDAO (M.Sc. / Dipl.-Ing.)",
-          testing: "Ingénieur Essais Fluides, Bancs d'Essais & Qualité (M.Sc. / Dipl.-Ing.)",
-          production: "Ingénieur Opérations, Automatisation & Production (M.Sc. / Dipl.-Ing.)"
-        },
-        summary:
-          "Ingénieur franco-allemand en fin de double diplôme en Génie Mécanique et Industriel (Arts et Métiers ParisTech et Karlsruhe Institute of Technology), je réalise mon projet de fin d'études au centre aérospatial allemand (DLR) à Stuttgart en automatisation Python et CAO (application CVeCS). J'associe l'ingénierie paramétrique MDAO à une expérience terrain chez LATITUDE Aerospace : installation de systèmes fluides sur de nouveaux bancs d'essais, campagnes de tests moteur et turbopompe haute/basse pression, relevés qualité, ainsi que développement d'outils d'automatisation financière et de l'outil inter-départements Offolio. Trilingue français, anglais (C1) et allemand (C1), avec un italien courant, je recherche un CDI (80 % à 100 %) en Suisse dès mi-mars 2027.",
-        quickFacts: [
-          { label: "Contrat visé", value: "CDI, 80 % - 100 %" },
-          { label: "Disponibilité", value: "15 mars 2027 (sans préavis bloquant)" },
-          { label: "Mobilité Suisse", value: "ZH, VD, BS, ZG, NE, GE, BE, GR, VS, SG" },
-          { label: "Langues", value: "FR (Natif), EN (C1), DE (C1), IT (Courant)" }
-        ]
-      },
-      sections: {
-        experienceTitle: "Expériences Professionnelles",
-        experienceSubtitle: "Filtrez par domaine d'ingénierie pour mettre en avant les réalisations pertinentes et adapter le titre principal.",
-        educationTitle: "Formation & Double Diplôme",
-        educationSubtitle: "Cursus franco-allemand associant la formation généraliste des Arts et Métiers et les spécialités Master du KIT.",
-        projectsTitle: "Projets d'Ingénierie & Engagements",
-        projectsSubtitle: "Cliquez sur une carte pour consulter le contexte, le périmètre technique exact, les outils et les résultats.",
-        skillsTitle: "Matrice Interactive de Compétences & Outils",
-        skillsSubtitle: "Filtrez par catégorie ou recherchez un logiciel CAO, un langage ou une compétence terrain.",
-        languagesTitle: "Langues & Certifications",
-        contactTitle: "Contact Direct Recruteurs & Managers",
-        contactSubtitle: "Accès direct pour les équipes RH et responsables techniques suisses. Aucun parrainage ni quota requis."
-      },
-      filters: [
-        { id: "all", label: "Tout" },
-        { id: "cad", label: "Automatisation CAO & IA" },
-        { id: "testing", label: "Essais & Terrain" },
-        { id: "production", label: "Opérations & Production" }
-      ],
-      experiences: [
-        {
-          id: "dlr",
-          role: "Projet de Fin d'Études (Masterarbeit) - Automatisation Python & CAO (CVeCS)",
-          org: "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
-          period: "09/2026 - 03/2027",
-          location: "Stuttgart, Allemagne",
-          categories: ["cad"],
-          tags: ["Python", "FreeCAD", "CATIA V5", "MDAO", "ISO/SAE/UN ECE", "Workflows LLM"],
-          summary: "Application Python/FreeCAD (CVeCS) de génération de surfaces véhicules, réduction MDAO et vérification réglementaire.",
-          bullets: [
-            "Développement d'une application Python et FreeCAD (CVeCS) et de chaînes paramétriques (CATIA V5, FreeCAD) automatisant la génération de surfaces extérieures de véhicules pour les équipes de conception.",
-            "Réduction de la complexité d'interface MDAO de N(N-1) à 2N (10 interfaces au lieu de 20 pour 5 disciplines) et compression de la dimensionnalité d'un facteur 15 à 20 (35 paramètres contre environ 1 300).",
-            "Automatisation de la vérification réglementaire (22 règles, 9 référentiels ISO/SAE/UN ECE) garantissant 100 % de géométries conformes dès la première génération en quelques secondes, avec exploration d'architectures LLM."
-          ]
-        },
-        {
-          id: "latitude-tests",
-          role: "Stage Ingénieur d'Essais & Intégration Fluides (Département TITAN)",
-          org: "LATITUDE Aerospace",
-          period: "07/2025 - 10/2025",
-          location: "Reims, France",
-          categories: ["testing"],
-          tags: ["Réseaux fluides", "Nouveaux bancs d'essais", "Haute/Basse pression", "Essais moteur & turbopompe", "Relevés qualité"],
-          summary: "Installation des systèmes fluides de nouveaux bancs d'essais, campagnes de tests moteur/turbopompe et relevés qualité.",
-          bullets: [
-            "Installation des systèmes fluides de nouveaux bancs d'essais et participation au montage et aux corrections des bancs d'essais.",
-            "Participation aux campagnes de tests moteur et turbopompe en haute et basse pression.",
-            "Réalisation des relevés qualité des équipements des réseaux fluides après installation."
-          ]
-        },
-        {
-          id: "latitude-finance",
-          role: "Stage Assistant Ingénieur - Département Finances & Structuration Opérationnelle",
-          org: "LATITUDE Aerospace",
-          period: "09/2024 - 01/2025",
-          location: "Reims, France",
-          categories: ["production", "cad"],
-          tags: ["Offolio", "Power BI", "Power Query", "Bilans financiers", "Gantt usine", "BOM"],
-          summary: "Automatisation des bilans financiers annuels et création de l'outil inter-départements Offolio pour toute l'usine.",
-          bullets: [
-            "Développement d'outils d'automatisation sous Power BI et Power Query pour les bilans financiers annuels ainsi que le suivi opérations, finance, comptabilité et RH.",
-            "Conception et déploiement de l'outil inter-départements Offolio chargé de mettre en commun les plannings Gantt et les objectifs des équipes de l'usine.",
-            "Appui au suivi des commandes et à la coordination fournisseurs (nomenclatures BOM et conformité des pièces)."
-          ]
-        }
-      ],
-      education: [
-        {
-          school: "Karlsruhe Institute of Technology (KIT)",
-          tag: "Double Diplôme · M.Sc.",
-          degree: "Master of Science (M.Sc.) en Génie Mécanique (Maschinenbau)",
-          period: "09/2024 - 03/2027",
-          location: "Karlsruhe, Allemagne",
-          layout: "pillar",
-          modules: [
-            {
-              title: "Spécialité Microsystèmes (Mikrosystemtechnik)",
-              items: ["Technologie des microsystèmes", "Procédés de fabrication microsystèmes", "Nanotechnologie", "Bionique", "Développement produit (Jungunternehmer)"]
-            },
-            {
-              title: "Spécialité Supply Chain",
-              items: ["Logistics & Supply Chain Management", "Logistique globale", "Intralogistique économe en énergie", "Stockage & distribution", "Sécurité technique (CE / ISO 12100)"]
-            },
-            {
-              title: "Tronc commun & électifs Master",
-              items: ["Data Science en génie mécanique", "Modélisation, simulation & dimensionnement", "Méthodes mathématiques", "Travaux pratiques laboratoire", "Global Production", "Économie & droit"]
-            }
-          ]
-        },
-        {
-          school: "Arts et Métiers ParisTech (ENSAM)",
-          tag: "Double Diplôme · Ingénieur",
-          degree: "Diplôme d'Ingénieur Généraliste (équivalent Master / Ingénieur HES)",
-          period: "09/2022 - 07/2025",
-          location: "Lille & Paris, France",
-          layout: "pillar",
-          modules: [
-            {
-              title: "Conception Produit & Système",
-              items: ["Conception mécanique (CAO/IAO/FAO)", "Cotation ISO GPS", "DFM / DFA", "Ingénierie systèmes"]
-            },
-            {
-              title: "Réalisation & Industrialisation",
-              items: ["Usinage CNC", "Tôlerie", "Injection plastique", "Procédés d'industrialisation"]
-            },
-            {
-              title: "Sciences de l'Ingénieur & Gestion",
-              items: ["Mécanique des solides", "Matériaux", "Énergétique & fluides", "Génie électrique", "Mathématiques & informatique", "Organisation industrielle & humaine"]
-            }
-          ]
-        },
-        {
-          school: "Lycée Marie Curie",
-          tag: "Socle Scientifique · CPGE PT",
-          degree: "Classes Préparatoires aux Grandes Écoles (CPGE - Physique et Technologie)",
-          period: "09/2019 - 07/2022",
-          location: "Nogent-sur-Oise (Oise), France",
-          layout: "foundation",
-          modules: [
-            {
-              title: "Formation intensive",
-              items: ["Mathématiques", "Physique", "Mécanique", "Sciences industrielles", "Conception mécanique"]
-            }
-          ]
-        }
-      ],
-      projectLabels: {
-        expand: "Voir le détail technique",
-        collapse: "Masquer le détail",
-        context: "Contexte",
-        architecture: "Périmètre technique et réalisation",
-        tools: "Outils utilisés",
-        outcome: "Résultats"
-      },
-      projects: [
-        {
-          id: "jungunternehmer",
-          title: "Prototype de distributeur automatisé de médicaments (Jungunternehmer)",
-          org: "Karlsruhe Institute of Technology (KIT)",
-          period: "10/2024 - 03/2025",
-          badge: "Microsystèmes & Prototypage",
-          summary: "Conception et réalisation en équipe d'un démonstrateur électromécanique fonctionnel sur six mois sous la supervision du Prof. Dario Mager.",
-          context: "Réalisé dans le cadre du module Mikrosystemproduktentwicklung für junge Unternehmer au KIT, du cahier des charges jusqu'à la validation physique.",
-          architecture: "Conception mécanique et électromécanique complète couvrant la CAO 3D, l'intégration de l'actionnement, le prototypage rapide et les tests fonctionnels.",
-          tools: ["CAO 3D", "Électromécanique", "Prototypage rapide", "Impression 3D", "Tests de validation"],
-          outcome: "Livraison d'un démonstrateur physique fonctionnel en six mois sous la supervision du Prof. Dario Mager."
-        },
-        {
-          id: "pintle-perseus",
-          title: "Projet Injecteur Pintle - Fusée expérimentale PERSEUS",
-          org: "ENSAM x CNES (Projet académique encadré)",
-          period: "2023 - 2024",
-          badge: "Propulsion & Aérospatial",
-          summary: "Projet académique encadré par les professeurs de l'ENSAM dans le cadre du programme PERSEUS porté par l'école et le CNES.",
-          context: "Projet d'ingénierie encadré par les enseignants-chercheurs des Arts et Métiers en lien direct avec le programme spatial PERSEUS du CNES.",
-          architecture: "Étude technique et conception mécanique centrées sur l'architecture de l'injecteur Pintle destiné à la fusée expérimentale PERSEUS.",
-          tools: ["Conception mécanique", "Mécanique des fluides", "CAO", "Propulsion", "Cadre CNES"],
-          outcome: "Contribution technique validée par l'équipe enseignante au programme conjoint ENSAM x CNES PERSEUS."
-        },
-        {
-          id: "gadzspace",
-          title: "Vice-Président de Gadz'Space (Concours étudiant C'Space)",
-          org: "Association étudiante Gadz'Space (ENSAM Lille)",
-          period: "2022 - 2024",
-          badge: "Association Spatiale",
-          summary: "Vice-Président de l'association inscrite au concours étudiant C'Space du CNES (stade des plans préliminaires).",
-          context: "Initiative associative étudiante distincte du projet académique encadré ENSAM/CNES sur l'injecteur Pintle PERSEUS.",
-          architecture: "Coordination de l'équipe étudiante et réalisation des plans préliminaires de fusée pour l'inscription au C'Space (projet arrêté au stade des plans, sans conception finale achevée).",
-          tools: ["Coordination d'équipe", "Plans préliminaires", "Organisation projet"],
-          outcome: "Structuration de l'équipe associative et production du dossier de plans préliminaires."
-        },
-        {
-          id: "optimization",
-          title: "Optimisation numérique sous contraintes & Machine Learning from scratch",
-          org: "Arts et Métiers ParisTech (ENSAM)",
-          period: "2022 - 2025",
-          badge: "Python Scientifique & Data",
-          summary: "Développement en Python et NumPy de solveurs d'optimisation sous contraintes et de classifieurs KNN.",
-          context: "Projets de calcul scientifique visant à maîtriser la convergence, la stabilité numérique et la gestion des contraintes sans boîtes noires.",
-          architecture: "Implémentation du gradient projeté, de l'algorithme primal-dual d'Uzawa (Lagrangien), de la recherche linéaire de section dorée, de la régression aux moindres carrés sur signaux bruités et du classifieur KNN.",
-          tools: ["Python", "NumPy", "Matplotlib", "Optimisation sous contraintes", "KNN", "Moindres carrés"],
-          outcome: "Solveurs modulaires et reproductibles pour l'optimisation d'ingénierie et le traitement de données bruitées."
-        },
-        {
-          id: "iot",
-          title: "Système IoT de suivi de ligne industrielle en essaim",
-          org: "Arts et Métiers ParisTech (ENSAM)",
-          period: "2023 - 2024",
-          badge: "Systèmes Embarqués & IoT",
-          summary: "Démonstrateur complet reliant capteurs physiques, microcontrôleurs C/C++ (Arduino), base SQL et interface web temps réel.",
-          context: "Projet Industrie 4.0 dédié à la remontée continue de mesures terrain sur une ligne industrielle.",
-          architecture: "Acquisition via capteurs physiques sur Arduino (C/C++), stockage structuré en base SQL et visualisation en direct sur tableau de bord web.",
-          tools: ["C/C++", "Arduino", "Capteurs physiques", "Base SQL", "Monitoring temps réel"],
-          outcome: "Chaîne de télémétrie fonctionnelle bout-en-bout du capteur physique au navigateur."
-        },
-        {
-          id: "safety-leadership",
-          title: "Responsable Sécurité & Opérations (3 000 pers.), Robotique & Leadership",
-          org: "AEG ENSAM Lille, Hackathon AMJE Défense, Aristée & Scoutisme",
-          period: "2022 - Continu",
-          badge: "Opérations & Leadership",
-          summary: "Sécurité des galas de 3 000 personnes (Siemens, Socotec, SDIS 59), 2e place Hackathon AMJE Défense, Robotique et Scoutisme.",
-          context: "Prise de responsabilités opérationnelles concrètes, gestion des risques sous contrainte réglementaire et engagements durables.",
-          architecture: "Cahiers des charges prévention/incendie pour la Nuit des Fignoss et la Nuit de l'Exance (3 000 personnes) en coordination avec Siemens, Socotec, Alpes Contrôle, Mairie de Lille et SDIS 59 ; Coupe de France de Robotique ; Co-fondateur d'Aristée ; Scoutisme 16 ans (5 ans chef, 2 ans trésorier) ; Président club d'improvisation théâtrale ; Professeur particulier (Academia, Alveus) ; Judo (8 ans).",
-          tools: ["Prévention & Sécurité", "Coordination institutionnelle", "Robotique", "PSC1 & EPI"],
-          outcome: "Événements de 3 000 participants conduits en sécurité et 2e place au Hackathon AMJE Défense (BITD)."
-        }
-      ],
-      skillCategories: [
-        { id: "all", label: "Tous les domaines" },
-        { id: "cad", label: "CAO / IAO / FAO & PLM" },
-        { id: "code", label: "Code, Data & Pilotage" },
-        { id: "hardware", label: "Fluides, Essais & Fabrication" }
-      ],
-      skillSearchPlaceholder: "Rechercher un outil ou une compétence (ex. CATIA, Python, FreeCAD, Offolio, Abaqus, SQL)...",
-      skills: [
-        { name: "CATIA V5 (Part, Surface, Assembly, Kinematics)", category: "cad", proof: "DLR Stuttgart & ENSAM" },
-        { name: "FreeCAD & CAO Paramétrique Python / MDAO (CVeCS)", category: "cad", proof: "DLR Stuttgart" },
-        { name: "Dassault Systèmes 3DEXPERIENCE (CAO & PLM)", category: "cad", proof: "ENSAM" },
-        { name: "OnShape & AutoCAD", category: "cad", proof: "ENSAM & Projets" },
-        { name: "Abaqus (Éléments finis FEA) & Modélisation/Simulation", category: "cad", proof: "ENSAM & KIT" },
-        { name: "PowerMill (FAO)", category: "cad", proof: "ENSAM" },
-        { name: "KiCad & CES EduPack", category: "cad", proof: "ENSAM & KIT" },
-        { name: "Cotation ISO GPS & DFM/DFA", category: "cad", proof: "ENSAM" },
-        { name: "Python (NumPy, Matplotlib, Data Science, CAO & LLM)", category: "code", proof: "DLR, KIT & ENSAM" },
-        { name: "Optimisation numérique sous contraintes & KNN", category: "code", proof: "ENSAM" },
-        { name: "Power BI, Power Query & Automatisation financière", category: "code", proof: "LATITUDE Aerospace (Finances)" },
-        { name: "Offolio (Outil Gantt & objectifs inter-départements)", category: "code", proof: "LATITUDE Aerospace" },
-        { name: "C/C++ (Acquisition capteurs Arduino)", category: "code", proof: "Projet IoT ENSAM" },
-        { name: "MATLAB / Simulink", category: "code", proof: "ENSAM & KIT" },
-        { name: "SQL & Monitoring temps réel", category: "code", proof: "Projet IoT ENSAM" },
-        { name: "Git / GitLab", category: "code", proof: "DLR & Projets" },
-        { name: "Installation systèmes fluides sur nouveaux bancs d'essais", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Campagnes essais moteur & turbopompe haute/basse pression", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Relevés qualité équipements & corrections bancs", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Microsystèmes, Procédés, Nanotechnologie & Bionique", category: "hardware", proof: "Spécialité KIT" },
-        { name: "Supply Chain, Global Production & Intralogistique", category: "hardware", proof: "Spécialité KIT" },
-        { name: "Usinage CNC, tôlerie, injection plastique & impression 3D", category: "hardware", proof: "ENSAM & KIT" },
-        { name: "Sécurité technique & machines (CE / ISO 12100)", category: "hardware", proof: "KIT Sicherheitstechnik" }
-      ],
-      languages: [
-        { name: "Français", level: "Langue maternelle", pct: 100 },
-        { name: "Anglais", level: "Courant (C1)", pct: 92 },
-        { name: "Allemand", level: "Courant / Professionnel (C1, expérience KIT & DLR)", pct: 92 },
-        { name: "Italien", level: "Courant", pct: 88 }
-      ],
-      certifications: [
-        "Permis de conduire B",
-        "Secourisme PSC1",
-        "Équipier de Première Intervention incendie (EPI)"
-      ],
-      contactCard: {
-        readyTitle: "Prêt pour la Suisse dès le 15 mars 2027",
-        readyText: "Citoyen français (UE/AELE), éligible directement au Permis B suisse dans le cadre de l'accord sur la libre circulation des personnes, sans parrainage ni quota. Disponible pour des entretiens en français, anglais (C1) ou allemand (C1).",
-        addressLabel: "Adresse principale",
-        addressValue: "Place Jules Renard, 75017 Paris, France (Actuellement à Stuttgart, Allemagne pour le PFE au DLR)",
-        salaryLabel: "Taux d'activité visé",
-        salaryValue: "80 % - 100 % en CDI"
-      }
+  fr: {
+    brandSub: "Portfolio Ingenieur",
+    nav: [
+      { href: "#experience", label: "Experiences" },
+      { href: "#education", label: "Formation" },
+      { href: "#projects", label: "Projets" },
+      { href: "#leadership", label: "Prix & Engagements" },
+      { href: "#skills", label: "Competences" },
+      { href: "#contact", label: "Contact" }
+    ],
+    hero: {
+      availability: "Diplome en mars 2027 | Recherche CDI en Suisse",
+      permit: "Citoyen UE/AELE | Eligible Permis B suisse sans quota",
+      title: "Ingenieur Mecanique, Systemes & Automatisation CAO par l'IA",
+      location: "Double Master KIT (M.Sc.) & Arts et Metiers ParisTech (M.Eng.) | Relocation Suisse",
+      summary: "Ingenieur mecanique multilingue, curieux de nature et toujours motive pour aller plus loin. Rigoureux et organise, j'aborde les problemes complexes avec methode et synthetise clairement mes idees. Je m'integre facilement dans une equipe grace a un bon sens relationnel. Diplome en mars 2027, je recherche un poste en CDI en Suisse.",
+      pdfFile: "assets/CV_Thibault_GINDRE_FR.pdf",
+      pdfLabel: "Telecharger le CV 1 page (FR)",
+      fullPdfFile: "assets/CV_Thibault_GINDRE_EN_2pages.pdf",
+      fullPdfLabel: "CV detaille 2 pages (EN)",
+      emailLabel: "Ecrire un email",
+      linkedinLabel: "LinkedIn",
+      printLabel: "Imprimer A4"
     },
-
-    de: {
-      pageTitle: "Thibault Gindre | Ingenieur Maschinenbau, Systemtechnik & CAD-Automatisierung",
-      nav: {
-        summary: "Profil",
-        experience: "Erfahrung",
-        education: "Ausbildung",
-        projects: "Projekte",
-        skills: "Kompetenzen",
-        contact: "Kontakt"
-      },
-      hero: {
-        badgeAvailability: "Vollzeit verfügbar ab 15. März 2027 (Mitte März 2027)",
-        badgePermit: "EU/EFTA-Bürger (Direkt berechtigt für Schweizer Bewilligung B)",
-        location: "Stuttgart, Deutschland (DLR) / Paris, Frankreich | Mobil in der ganzen Schweiz",
-        downloadPdf: "1-Seiten-Lebenslauf laden (DE PDF)",
-        printBtn: "A4 drucken",
-        contactBtn: "Direkte E-Mail",
-        titlesByFilter: {
-          all: "Ingenieur Maschinenbau, Systemtechnik & CAD-Automatisierung (M.Sc. / Dipl.-Ing.)",
-          cad: "Ingenieur CAD-Automatisierung, Parametrik & MDAO (M.Sc. / Dipl.-Ing.)",
-          testing: "Ingenieur Fluid-Prüfstände, Versuchstechnik & Qualität (M.Sc. / Dipl.-Ing.)",
-          production: "Ingenieur Betrieb, Prozessautomatisierung & Produktion (M.Sc. / Dipl.-Ing.)"
+    quickFacts: [
+      { value: "~1 300 -> 100", label: "Parametres CAO reduits via IA a base de regles au DLR" },
+      { value: "~50 / jour", label: "Formes de vehicules explorees par agents IA (FreeCAD & Python)" },
+      { value: "31 regles WVTA", label: "Regles d'homologation verifiees automatiquement en 3D" },
+      { value: "4 Langues", label: "Francais C2, Anglais C1, Allemand C1, Italien C1" }
+    ],
+    cadStudio: {
+      kicker: "VIEWPORT 3D D'INGENIERIE EN DIRECT",
+      title: "CAO Parametrique Interactive & Jumeaux Numeriques",
+      subtitle: "Explorez 3 modeles 3D proceduraux inspires de mon memoire au DLR, de la propulsion PERSEUS et de l'usinage CNC 5 axes. Glissez pour pivoter en 3D et ajustez les parametres.",
+      sweepBtn: "Exploration Agent IA",
+      wireframeBtn: "Rayons X / Ombre",
+      resetViewBtn: "Reinitialiser 3D",
+      dragHint: "Glisser pour pivoter en 3D",
+      models: [
+        {
+          id: "dlr_car",
+          tabLabel: "01 / Vehicule IA DLR (WVTA)",
+          badge: "Memoire DLR & KIT",
+          status: "WVTA 31/31 VALIDE",
+          caption: "Carrosserie parametrique pilotee par regles avec re-agencement temps reel batterie et reservoirs H2.",
+          param1Label: "Ligne de Toit & Aero",
+          param2Label: "Empattement & Packaging H2",
+          hudLabels: [
+            { key: "Entrees actives", val: "100 -> ~1 300 derives" },
+            { key: "Packaging H2 + Bat.", val: "Ajuste en temps reel" },
+            { key: "Regles WVTA", val: "31 / 31 VALIDE" }
+          ]
         },
-        summary:
-          "Deutsch-französischer Doppel-Master-Absolvent im Maschinenbau (Arts et Métiers ParisTech und Karlsruher Institut für Technologie), derzeit Masterand am Deutschen Zentrum für Luft- und Raumfahrt (DLR) in Stuttgart im Bereich Python- und CAD-Automatisierung (CVeCS). Ich verbinde parametrische MDAO-Entwicklung mit Praxiserfahrung bei LATITUDE Aerospace: Installation von Fluidsystemen für neue Prüfstände, Hoch- und Niederdruck-Triebwerks- und Turbopumpenversuche, Qualitätsaufnahmen sowie Automatisierung von Jahresabschlüssen und Entwicklung des abteilungsübergreifenden Werks-Tools Offolio. Fliessend in Deutsch (C1), Englisch (C1), Französisch und Italienisch suche ich eine unbefristete Festanstellung (80 % bis 100 %) in der Schweiz ab Mitte März 2027.",
-        quickFacts: [
-          { label: "Anstellungsart", value: "Unbefristete Festanstellung, 80 % - 100 %" },
-          { label: "Startdatum", value: "15. März 2027 (keine Kündigungsfrist)" },
-          { label: "Schweiz-Mobilität", value: "ZH, VD, BS, ZG, NE, GE, BE, GR, VS, SG" },
-          { label: "Sprachen", value: "FR (Muttersprache), EN (C1), DE (C1), IT (Fliessend)" }
+        {
+          id: "pintle_injector",
+          tabLabel: "02 / Injecteur Pintle Fusee",
+          badge: "CNES PERSEUS & Latitude",
+          status: "FLUX COAXIAL OK",
+          caption: "Coupe 270 degres d'une chambre moteur-fusee avec injecteur coaxial Pintle et dynamique de jet.",
+          param1Label: "Course Pintle / Jeu Annulaire",
+          param2Label: "Divergent & Angle Swirl",
+          hudLabels: [
+            { key: "Architecture", val: "Pintle Coaxial (DFM)" },
+            { key: "Ecoulement", val: "Nappe Axiale + Cone" },
+            { key: "Campagnes", val: "PERSEUS & Banc d'Essai" }
+          ]
+        },
+        {
+          id: "cnc_5axis",
+          tabLabel: "03 / Parcours CNC 5 Axes",
+          badge: "Fusion 360 & PowerMill FAO",
+          status: "ZERO COLLISION",
+          caption: "Surface helicoidale libre avec vecteur outil 5 axes oriente en continu selon la normale.",
+          param1Label: "Pas de Torsion Helicoidale",
+          param2Label: "Profondeur de Cannelure",
+          hudLabels: [
+            { key: "Cinematique", val: "5 Axes Simultanes" },
+            { key: "Surface", val: "Spline Surfacique Libre" },
+            { key: "Controle Collision", val: "Trajectoire Validee" }
+          ]
+        }
+      ]
+    },
+    sections: {
+      experienceTitle: "Experiences Professionnelles",
+      experienceSubtitle: "R&D aerospatiale et automobile, bancs d'essais moteurs-fusees et performance industrielle.",
+      educationTitle: "Formation",
+      educationSubtitle: "Double diplome franco-allemand en Genie Mecanique et Industriel.",
+      projectsTitle: "Projets d'Ingenierie",
+      projectsSubtitle: "8 projets concrets en Conception Mecanique & Usinage, IA & Automatisation, et Robotique. Cliquez sur une carte pour l'ouvrir.",
+      leadershipTitle: "Prix, Concours & Leadership",
+      leadershipSubtitle: "Podiums hackathons, direction associative spatiale, securite evenementielle et engagement scout.",
+      awardsHeading: "Prix & Concours",
+      volunteeringHeading: "Leadership & Benevolat",
+      skillsTitle: "Competences & Outils",
+      skillsSubtitle: "CAO/PLM, conception mecanique et simulation, fabrication, logiciel et workflows IA.",
+      skillSearchPlaceholder: "Filtrer CATIA, Siemens NX, Python, FreeCAD, Ollama...",
+      languagesTitle: "Langues, Certifications & Centres d'interet",
+      langCardTitle: "Langues (CECR)",
+      certCardTitle: "Certifications & Habilitations",
+      interestsCardTitle: "Interets, Sports & Arts"
+    },
+    expFilters: [
+      { id: "all", label: "Tout" },
+      { id: "cad_ai", label: "IA & Automatisation CAO" },
+      { id: "testing", label: "Bancs d'Essais" },
+      { id: "industrial", label: "Industriel & Data" }
+    ],
+    experiences: [
+      {
+        categories: ["cad_ai"],
+        role: "Projet de Fin d'Etudes - AI-Driven Design Engineer",
+        company: "Centre Aerospatial Allemand (DLR) & KIT",
+        sector: "Industrie spatiale",
+        period: "Sep 2026 - Mar 2027",
+        location: "Stuttgart, Allemagne",
+        bullets: [
+          "Developpement d'un systeme d'IA a base de connaissances en Python et FreeCAD conforme a 11 normes ISO, SAE et UN ECE.",
+          "Reduction des parametres d'entree d'un concept vehicule de ~1 300 a ~100, les regles de conception derivant le reste.",
+          "Exploration de ~50 formes de vehicules par jour via des agents IA, avec re-agencement batterie et reservoir hydrogene.",
+          "Detection precoce des non-conformites d'homologation en verifiant le modele 3D contre 31 regles WVTA."
+        ],
+        tags: ["Python", "FreeCAD", "Agents IA", "CAO Parametrique", "ISO / SAE / UN ECE", "WVTA"]
+      },
+      {
+        categories: ["testing"],
+        role: "Stage - Ingenieur Bancs d'Essais",
+        company: "Latitude",
+        sector: "Industrie spatiale",
+        period: "Aout 2025 - Oct 2025",
+        location: "Reims, France",
+        bullets: [
+          "Assemblage, cablage et tests sous pression de lignes fluides et pneumatiques pour bancs d'essais moteurs-fusees.",
+          "Instrumentation des bancs avec capteurs de pression, temperature et debit pour le suivi en temps reel.",
+          "Analyse cause racine des pannes sur site et redaction de fiches d'anomalies pour l'equipe conception.",
+          "Standardisation du montage et de la maintenance des bancs via des controles qualite."
+        ],
+        tags: ["Bancs d'Essais", "Fluides Haute/Basse Pression", "Pneumatique", "Capteurs", "Diagnostic", "Qualite"]
+      },
+      {
+        categories: ["industrial"],
+        role: "Stage - Ingenieur Performance Industrielle",
+        company: "Latitude",
+        sector: "Industrie spatiale",
+        period: "Sep 2024 - Jan 2025",
+        location: "Reims, France",
+        bullets: [
+          "Creation d'outils de suivi inter-departements sous Power BI revelant les goulots en revues d'equipes.",
+          "Deploiement d'un logiciel de gestion de projets et production pour planifier les taches et suivre la fabrication.",
+          "Automatisation du reporting financier investisseurs via Power Query, reduisant la preparation de ~2 jours a ~2 heures.",
+          "Analyse de la masse salariale et du turnover dans une scale-up de ~150 personnes via tableaux de bord."
+        ],
+        tags: ["Power BI", "Power Query", "Gestion de Production", "Tableaux de bord", "Operations"]
+      }
+    ],
+    education: [
+      {
+        school: "Karlsruhe Institute of Technology (KIT)",
+        degree: "Master of Science (M.Sc.) - Genie Mecanique",
+        period: "Sep 2024 - Mar 2027",
+        location: "Karlsruhe, Allemagne",
+        summary: "Double Master franco-allemand combinant microsystemes, science des donnees pour l'ingenieur, securite des machines et production globale.",
+        courses: [
+          "Modelisation, Simulation et Conception",
+          "Engineering Data Science",
+          "Methodes Mathematiques",
+          "Conception & Fabrication Microsystemes",
+          "Nanotechnologie",
+          "Securite Technique (CE / ISO 12100)",
+          "Global Production",
+          "Supply Chain",
+          "Intralogistique",
+          "Systemes de Stockage"
         ]
       },
-      sections: {
-        experienceTitle: "Berufserfahrung",
-        experienceSubtitle: "Filtern Sie nach Schwerpunkt, um relevante Erfolge hervorzuheben und den Profiltitel anzupassen.",
-        educationTitle: "Ausbildung & Doppeldiplom",
-        educationSubtitle: "Deutsch-französische Ingenieurausbildung zwischen ENSAM und den Master-Schwerpunkten am KIT.",
-        projectsTitle: "Ingenieurprojekte & Engagement",
-        projectsSubtitle: "Klicken Sie auf eine Karte für Kontext, genauen technischen Umfang, Werkzeuge und Ergebnisse.",
-        skillsTitle: "Interaktive Kompetenz- & Tool-Matrix",
-        skillsSubtitle: "Nach Bereich filtern oder direkt nach CAD-Software, Programmiersprache oder Prüfstandskompetenz suchen.",
-        languagesTitle: "Sprachen & Zertifikate",
-        contactTitle: "Kontakt für HR & Fachabteilungen",
-        contactSubtitle: "Direkter Kontakt für Schweizer Recruiter und Teamleiter. Kein Visums-Sponsoring oder Kontingent erforderlich."
+      {
+        school: "Arts et Metiers ParisTech (ENSAM)",
+        degree: "Diplome d'Ingenieur (M.Eng.) - Genie Mecanique & Industriel",
+        period: "Sep 2022 - Mar 2027",
+        location: "Lille & Paris, France",
+        summary: "Formation d'ingenieur generaliste orientee conception mecanique, calcul elements finis, procedes de fabrication, automatisme et gestion industrielle.",
+        courses: [
+          "Conception Produit",
+          "CAO & Conception Systemes",
+          "Elements Finis (FEA)",
+          "Mecanique des Solides",
+          "Science des Materiaux",
+          "Fabrication Additive",
+          "Electronique & Automatisme",
+          "Informatique",
+          "Thermodynamique",
+          "Mecanique des Fluides",
+          "Management"
+        ]
       },
-      filters: [
-        { id: "all", label: "Alle" },
-        { id: "cad", label: "CAD-Automatisierung & KI" },
-        { id: "testing", label: "Versuch & Prüfstand" },
-        { id: "production", label: "Betrieb & Produktion" }
-      ],
-      experiences: [
-        {
-          id: "dlr",
-          role: "Masterarbeit - Python- & CAD-Automatisierung (CVeCS)",
-          org: "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
-          period: "09/2026 - 03/2027",
-          location: "Stuttgart, Deutschland",
-          categories: ["cad"],
-          tags: ["Python", "FreeCAD", "CATIA V5", "MDAO", "ISO/SAE/UN ECE", "LLM-Workflows"],
-          summary: "Python/FreeCAD-Anwendung (CVeCS) zur automatisierten Fahrzeugaussenflächen-Generierung und Normenprüfung.",
-          bullets: [
-            "Entwicklung einer Python- und FreeCAD-Anwendung (CVeCS) sowie parametrischer CATIA-V5/FreeCAD-Ketten zur automatisierten Generierung von Fahrzeugaussenflächen.",
-            "Reduktion der MDAO-Schnittstellenkomplexität von N(N-1) auf 2N (10 statt 20 bei 5 Disziplinen) und Parameterkompression um den Faktor 15 bis 20 (35 statt ~1 300 Parameter).",
-            "Automatisierte Normenprüfung (22 Regeln aus 9 ISO-, SAE- und UN-ECE-Standards) für 100 % regelkonforme Geometrien in Sekunden sowie Untersuchung LLM-gestützter Workflows."
-          ]
-        },
-        {
-          id: "latitude-tests",
-          role: "Praktikum Versuchs- & Fluidtechnik-Ingenieur (Abteilung TITAN)",
-          org: "LATITUDE Aerospace",
-          period: "07/2025 - 10/2025",
-          location: "Reims, Frankreich",
-          categories: ["testing"],
-          tags: ["Fluidsysteme", "Neue Prüfstände", "Hoch-/Niederdruck", "Triebwerks- & Turbopumpentests", "Qualitätsaufnahmen"],
-          summary: "Installation von Fluidsystemen neuer Prüfstände, Hoch- und Niederdruckversuche an Triebwerken/Turbopumpen und Qualitätsaufnahmen.",
-          bullets: [
-            "Installation der Fluidsysteme neuer Prüfstände sowie Mitwirkung bei Aufbau und Prüfstandskorrekturen.",
-            "Durchführung von Hoch- und Niederdruck-Triebwerks- und Turbopumpentests.",
-            "Qualitätsaufnahme der Anlagenkomponenten der Fluidnetzwerke nach der Installation."
-          ]
-        },
-        {
-          id: "latitude-finance",
-          role: "Praktikum Assistenzingenieur - Finanzabteilung & Werks-Tools",
-          org: "LATITUDE Aerospace",
-          period: "09/2024 - 01/2025",
-          location: "Reims, Frankreich",
-          categories: ["production", "cad"],
-          tags: ["Offolio", "Power BI", "Power Query", "Jahresabschlüsse", "Werks-Gantt", "BOM"],
-          summary: "Automatisierung von Jahresabschlüssen und Einführung des abteilungsübergreifenden Planungstools Offolio.",
-          bullets: [
-            "Entwicklung von Automatisierungstools in Power BI und Power Query für Jahresabschlüsse sowie Betriebs-, Finanz-, Buchhaltungs- und HR-Tracking.",
-            "Konzeption und Einführung des abteilungsübergreifenden Tools Offolio zur gemeinsamen Verwaltung von Gantt-Plänen und Werkszielen.",
-            "Unterstützung bei Lieferantenkoordination und Stücklistenkontrolle (BOM)."
-          ]
-        }
-      ],
-      education: [
-        {
-          school: "Karlsruher Institut für Technologie (KIT)",
-          tag: "Doppeldiplom · M.Sc.",
-          degree: "Master of Science (M.Sc.) im Maschinenbau",
-          period: "09/2024 - 03/2027",
-          location: "Karlsruhe, Deutschland",
-          layout: "pillar",
-          modules: [
-            {
-              title: "Schwerpunkt Mikrosystemtechnik",
-              items: ["Introduction to Microsystem Technology", "Fertigungsprozesse der Mikrosystemtechnik", "Nanotechnologie", "Bionik", "Produktentwicklung (Jungunternehmer)"]
-            },
-            {
-              title: "Schwerpunkt Supply Chain Technologien",
-              items: ["Logistics & Supply Chain Management", "Globale Logistik", "Energieeffiziente Intralogistik", "Lager- & Distributionssysteme", "Sicherheitstechnik (CE / ISO 12100)"]
-            },
-            {
-              title: "Kern- & Wahlbereich Master",
-              items: ["Data Science im Maschinenbau", "Modellierung, Simulation & Auslegung", "Mathematische Methoden", "Laborpraktikum", "Global Production", "Wirtschaft & Recht"]
-            }
-          ]
-        },
-        {
-          school: "Arts et Métiers ParisTech (ENSAM)",
-          tag: "Doppeldiplom · Dipl.-Ing.",
-          degree: "Diplôme d'Ingénieur (M.Sc. / FH-Äquivalent Maschinenbau)",
-          period: "09/2022 - 07/2025",
-          location: "Lille & Paris, Frankreich",
-          layout: "pillar",
-          modules: [
-            {
-              title: "Produkt- & Systemkonstruktion",
-              items: ["Maschinenkonstruktion (CAD/CAE/CAM)", "ISO GPS", "DFM / DFA", "Systemtechnik"]
-            },
-            {
-              title: "Fertigung & Industrialisierung",
-              items: ["CNC-Zerspanung", "Blechbearbeitung", "Spritzgiessen", "Industrialisierungsverfahren"]
-            },
-            {
-              title: "Ingenieurwissenschaften & Management",
-              items: ["Festkörpermechanik", "Werkstoffe", "Energietechnik & Strömungsmechanik", "Elektrotechnik", "Mathematik & Informatik", "Betriebswirtschaft & Organisation"]
-            }
-          ]
-        },
-        {
-          school: "Lycée Marie Curie",
-          tag: "Grundlagen · CPGE PT",
-          degree: "Naturwissenschaftliche Vorbereitungsklassen (CPGE - Physik & Technik)",
-          period: "09/2019 - 07/2022",
-          location: "Nogent-sur-Oise (Oise), Frankreich",
-          layout: "foundation",
-          modules: [
-            {
-              title: "Intensivstudium",
-              items: ["Mathematik", "Physik", "Mechanik", "Ingenieurwissenschaften", "Konstruktion"]
-            }
-          ]
-        }
-      ],
-      projectLabels: {
-        expand: "Technische Details anzeigen",
-        collapse: "Details ausblenden",
-        context: "Kontext",
-        architecture: "Technischer Umfang & Umsetzung",
-        tools: "Werkzeuge",
-        outcome: "Ergebnisse"
-      },
-      projects: [
-        {
-          id: "jungunternehmer",
-          title: "Prototyp eines automatisierten Medikamentenspenders (Jungunternehmer)",
-          org: "Karlsruher Institut für Technologie (KIT)",
-          period: "10/2024 - 03/2025",
-          badge: "Mikrosystemtechnik & Prototyping",
-          summary: "Sechsmonatige Teamentwicklung eines funktionsfähigen elektromechanischen Demonstrators unter Prof. Dario Mager.",
-          context: "Durchgeführt im KIT-Modul Mikrosystemproduktentwicklung für junge Unternehmer von der Anforderungsdefinition bis zum getesteten Funktionsmuster.",
-          architecture: "Ganzheitliche 3D-CAD-Konstruktion, Integration der Aktorik, Rapid Prototyping und Validierungstests.",
-          tools: ["3D-CAD", "Elektromechanik", "Rapid Prototyping", "3D-Druck", "Validierungstests"],
-          outcome: "Erfolgreiche Fertigstellung und Funktionsprüfung eines physischen Demonstrators in sechs Monaten."
-        },
-        {
-          id: "pintle-perseus",
-          title: "Pintle-Injektor-Projekt - Experimentalrakete PERSEUS",
-          org: "ENSAM x CNES (Hochschulbetreutes Projekt)",
-          period: "2023 - 2024",
-          badge: "Antrieb & Raumfahrt",
-          summary: "Von ENSAM-Professoren betreutes Studienprojekt im Rahmen des gemeinsamen PERSEUS-Raketenprogramms mit dem CNES.",
-          context: "Akademisches Ingenieurprojekt unter Anleitung von ENSAM-Dozenten zur Unterstützung der Experimentalrakete PERSEUS (ENSAM und CNES).",
-          architecture: "Technische Auslegung und Konstruktionsstudie für den Pintle-Injektor der Rakete PERSEUS.",
-          tools: ["Maschinenbau", "Strömungsmechanik", "CAD", "Antriebstechnik", "CNES-Rahmen"],
-          outcome: "Fachlich betreuter technischer Beitrag zum gemeinsamen ENSAM- und CNES-Programm PERSEUS."
-        },
-        {
-          id: "gadzspace",
-          title: "Vizepräsident von Gadz'Space (Studentenwettbewerb C'Space)",
-          org: "Studentenverein Gadz'Space (ENSAM Lille)",
-          period: "2022 - 2024",
-          badge: "Raumfahrt-Verein",
-          summary: "Vizepräsident des für den CNES-Wettbewerb C'Space angemeldeten Studentenvereins (Vorplanungs- und Zeichnungsphase).",
-          context: "Eigenständige studentische Vereinsinitiative, getrennt vom hochschulbetreuten ENSAM/CNES-Projekt PERSEUS Pintle.",
-          architecture: "Teamkoordination und Erstellung vorläufiger Raketenpläne für den Wettbewerb C'Space (im Planungsstadium abgeschlossen, ohne fertige Endkonstruktion).",
-          tools: ["Teamkoordination", "Vorplanung & Zeichnungen", "Projektorganisation"],
-          outcome: "Strukturierung des Studententeams und Ausarbeitung der Vorplanungsunterlagen."
-        },
-        {
-          id: "optimization",
-          title: "Restringierte numerische Optimierung & Machine Learning from Scratch",
-          org: "Arts et Métiers ParisTech (ENSAM)",
-          period: "2022 - 2025",
-          badge: "Wissenschaftliches Python",
-          summary: "Eigenständige Implementierung von Optimierungslösern und KNN-Klassifikatoren in Python und NumPy.",
-          context: "Ingenieurmathematische Projekte zum tiefen Verständnis numerischer Stabilität und Nebenbedingungen ohne Black-Box-Bibliotheken.",
-          architecture: "Programmierung von projiziertem Gradientenabstieg, primal-dualem Uzawa-Algorithmus, Goldener-Schnitt-Suche, Kleinste-Quadrate-Regression und KNN-Klassifikation.",
-          tools: ["Python", "NumPy", "Matplotlib", "Optimierung", "KNN", "Regression"],
-          outcome: "Modulare, nachvollziehbare numerische Löser für technische Auslegungs- und Datenanalyseaufgaben."
-        },
-        {
-          id: "iot",
-          title: "Echtzeit-IoT-System zur Fertigungslinien-Überwachung",
-          org: "Arts et Métiers ParisTech (ENSAM)",
-          period: "2023 - 2024",
-          badge: "Embedded & IoT",
-          summary: "Kompletter Demonstrator aus physischen Sensoren, C/C++-Mikrocontrollern (Arduino), SQL-Datenbank und Web-Dashboard.",
-          context: "Industrie-4.0-Projekt zur kontinuierlichen Erfassung und Echtzeit-Visualisierung von Produktionskennzahlen.",
-          architecture: "Sensoranbindung an Arduino-Mikrocontroller in C/C++, strukturierte Speicherung in SQL und Live-Darstellung über eine Weboberfläche.",
-          tools: ["C/C++", "Arduino", "Sensoren", "SQL-Datenbank", "Live-Monitoring"],
-          outcome: "Durchgängige Telemetriekette vom physischen Sensor bis zur Live-Visualisierung im Browser."
-        },
-        {
-          id: "safety-leadership",
-          title: "Sicherheitsleiter (3 000 Gäste), Robotik & Führung",
-          org: "AEG ENSAM Lille, AMJE Defense Hackathon, Aristée & Pfadfinder",
-          period: "2022 - Laufend",
-          badge: "Betrieb & Führung",
-          summary: "Sicherheitskonzepte für Galas mit 3 000 Gästen (Siemens, Socotec, SDIS 59), 2. Platz AMJE Defense Hackathon, Robotik & Pfadfinder.",
-          context: "Operative Verantwortung bei Grossveranstaltungen, Technik-Wettbewerben und langjähriger Jugendarbeit.",
-          architecture: "Brandschutz- und Sicherheitslastenhefte für 3 000 Gäste in Abstimmung mit Siemens, Socotec, Alpes Contrôle, Stadt Lille und Feuerwehr SDIS 59; Coupe de France de Robotique; Mitgründer Aristée; 16 Jahre Pfadfinder (5 J. Leiter, 2 J. Kassierer); Präsident Improtheater-Club; Nachhilfelehrer (Academia, Alveus); 8 Jahre Judo.",
-          tools: ["Sicherheitsmanagement", "Behördenkoordination", "Robotik", "PSC1 & EPI"],
-          outcome: "Sichere Durchführung von Grossveranstaltungen und 2. Platz beim AMJE-Verteidigungs-Hackathon."
-        }
-      ],
-      skillCategories: [
-        { id: "all", label: "Alle Bereiche" },
-        { id: "cad", label: "CAD / CAE / CAM & PLM" },
-        { id: "code", label: "Code, Daten & Steuerung" },
-        { id: "hardware", label: "Fluidik, Versuch & Fertigung" }
-      ],
-      skillSearchPlaceholder: "Nach Tool oder Kompetenz suchen (z. B. CATIA, Python, FreeCAD, Offolio, Abaqus, SQL)...",
-      skills: [
-        { name: "CATIA V5 (Part, Surface, Assembly, Kinematics)", category: "cad", proof: "DLR Stuttgart & ENSAM" },
-        { name: "FreeCAD & Parametrisches Python-CAD / MDAO (CVeCS)", category: "cad", proof: "DLR Stuttgart" },
-        { name: "Dassault Systèmes 3DEXPERIENCE (CAD & PLM)", category: "cad", proof: "ENSAM" },
-        { name: "OnShape & AutoCAD", category: "cad", proof: "ENSAM & Projekte" },
-        { name: "Abaqus (FEM) & Modellierung / Simulation", category: "cad", proof: "ENSAM & KIT" },
-        { name: "PowerMill (CAM)", category: "cad", proof: "ENSAM" },
-        { name: "KiCad & CES EduPack", category: "cad", proof: "ENSAM & KIT" },
-        { name: "ISO GPS & DFM/DFA", category: "cad", proof: "ENSAM" },
-        { name: "Python (NumPy, Matplotlib, Data Science, CAD & LLM)", category: "code", proof: "DLR, KIT & ENSAM" },
-        { name: "Restringierte numerische Optimierung & KNN", category: "code", proof: "ENSAM" },
-        { name: "Power BI, Power Query & Finanz-Automatisierung", category: "code", proof: "LATITUDE Aerospace (Finanzen)" },
-        { name: "Offolio (Werksweites Gantt- & Ziel-Tool)", category: "code", proof: "LATITUDE Aerospace" },
-        { name: "C/C++ (Arduino Sensorerfassung)", category: "code", proof: "ENSAM IoT-Projekt" },
-        { name: "MATLAB / Simulink", category: "code", proof: "ENSAM & KIT" },
-        { name: "SQL & Echtzeit-Monitoring", category: "code", proof: "ENSAM IoT-Projekt" },
-        { name: "Git / GitLab", category: "code", proof: "DLR & Projekte" },
-        { name: "Installation von Fluidsystemen neuer Prüfstände", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Hoch-/Niederdruck-Triebwerks- & Turbopumpentests", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Qualitätsaufnahmen & Prüfstandskorrekturen", category: "hardware", proof: "LATITUDE Aerospace (TITAN)" },
-        { name: "Mikrosystemtechnik, Fertigungsprozesse, Nano & Bionik", category: "hardware", proof: "KIT-Schwerpunkt" },
-        { name: "Supply Chain, Global Production & Intralogistik", category: "hardware", proof: "KIT-Schwerpunkt" },
-        { name: "CNC, Blechbearbeitung, Spritzgiessen & 3D-Druck", category: "hardware", proof: "ENSAM & KIT" },
-        { name: "Sicherheitstechnik & Maschinensicherheit (CE / ISO 12100)", category: "hardware", proof: "KIT Sicherheitstechnik" }
-      ],
-      languages: [
-        { name: "Französisch", level: "Muttersprache", pct: 100 },
-        { name: "Englisch", level: "Fliessend (C1)", pct: 92 },
-        { name: "Deutsch", level: "Fliessend / Verhandlungssicher (C1, KIT & DLR)", pct: 92 },
-        { name: "Italienisch", level: "Fliessend", pct: 88 }
-      ],
-      certifications: [
-        "Führerschein Kategorie B",
-        "Ersthelfer-Zertifikat (PSC1)",
-        "Brandschutzhelfer (EPI)"
-      ],
-      contactCard: {
-        readyTitle: "Bereit für die Schweiz ab 15. März 2027",
-        readyText: "Französischer Staatsbürger (EU/EFTA), direkt berechtigt für die Schweizer Aufenthaltsbewilligung B im Rahmen des Personenfreizügigkeitsabkommens, ohne Visums-Sponsoring oder Kontingent. Verfügbar für Gespräche auf Deutsch (C1), Englisch (C1) oder Französisch.",
-        addressLabel: "Hauptwohnsitz",
-        addressValue: "Place Jules Renard, 75017 Paris, Frankreich (Derzeit in Stuttgart für die Masterarbeit am DLR)",
-        salaryLabel: "Gewünschtes Pensum",
-        salaryValue: "80 % - 100 % unbefristet"
+      {
+        compact: true,
+        school: "Lycee Marie Curie",
+        degree: "CPGE Physique & Technologie (PT) - Classes Preparatoires aux Grandes Ecoles",
+        period: "Sep 2019 - Juil 2022",
+        location: "Nogent-sur-Oise (Oise), France",
+        summary: "Formation scientifique intensive en mathematiques, physique, sciences industrielles de l'ingenieur et conception mecanique.",
+        courses: []
       }
+    ],
+    projectFilters: [
+      { id: "all", label: "Tous (8)" },
+      { id: "mechanical", label: "Mecanique & FAO" },
+      { id: "ai_software", label: "IA & Automatisation" },
+      { id: "robotics", label: "Etudes & Robotique" }
+    ],
+    projects: [
+      {
+        category: "mechanical",
+        categoryLabel: "Conception Mecanique & Fabrication",
+        title: "Chaudiere a vapeur a echelle reduite - Arts et Metiers ParisTech",
+        subtitle: "CAO/FAO, usinage et tresorerie projet",
+        period: "Sep 2023 - Dec 2026",
+        bullets: [
+          "Modelisation de la chaudiere et de son chassi acier sous Onshape comme piece de fin de promotion.",
+          "Gestion du budget et des achats, et usinage des pieces de fonderie sous CATIA V5 et PowerMill."
+        ],
+        tags: ["Onshape", "CATIA V5", "PowerMill FAO", "Fonderie", "Budget & Achats"]
+      },
+      {
+        category: "mechanical",
+        categoryLabel: "Conception Mecanique & Fabrication",
+        title: "Distributeur automatise de medicaments - KIT",
+        subtitle: "Developpement produit et conception electromecanique",
+        period: "Oct 2025 - Mar 2026",
+        bullets: [
+          "Conception et realisation d'un prototype fonctionnel en 6 mois, des assemblages CAO 3D au prototypage rapide.",
+          "Traduction des exigences utilisateur et securite en actionnement electromecanique valide sur demonstrateur."
+        ],
+        tags: ["CAO 3D", "Prototypage Rapide", "Electromecanique", "Securite"]
+      },
+      {
+        category: "mechanical",
+        categoryLabel: "Conception Mecanique & Fabrication",
+        title: "Canne en bois torsadee - Arts et Metiers ParisTech",
+        subtitle: "CAO surfacique et usinage 5 axes",
+        period: "Mar 2023 - Juin 2023",
+        bullets: [
+          "Modelisation de la forme torsadee sous Fusion 360 pour offrir a un professeur en situation de handicap.",
+          "Programmation des parcours d'usinage CNC 5 axes."
+        ],
+        tags: ["Fusion 360", "CAO Surfacique", "CNC 5 axes", "FAO"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "IA, Logiciel & Automatisation",
+        title: "Laboratoire IA auto-heberge - Projet personnel",
+        subtitle: "Developpement pilote par l'IA et modeles locaux",
+        period: "Sep 2025 - Dec 2026",
+        bullets: [
+          "Deploiement d'un cloud prive executant des LLM locaux avec Ollama, gardant code et donnees d'ingenierie sur site.",
+          "Utilisation d'agents de codage IA sur modeles locaux pour concevoir et tester plus vite des outils Python."
+        ],
+        tags: ["Ollama", "LLM Locaux", "Agents IA", "Python", "Cloud Prive"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "IA, Logiciel & Automatisation",
+        title: "Systeme de suivi de ligne industrielle - Arts et Metiers ParisTech",
+        subtitle: "Capteurs, C/C++ embarque & SQL",
+        period: "Sep 2024 - Juin 2025",
+        bullets: [
+          "Connexion de capteurs, cartes Arduino C/C++ et serveur SQL au sein d'une chaine d'acquisition complete.",
+          "Affichage en direct des temps de cycle et anomalies dans un tableau de bord web."
+        ],
+        tags: ["Arduino C/C++", "Capteurs", "SQL", "Dashboard Web", "IoT"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "IA, Logiciel & Automatisation",
+        title: "Solveurs d'optimisation et Machine Learning - Arts et Metiers ParisTech",
+        subtitle: "Python, NumPy et vision robotique",
+        period: "Sep 2022 - Jan 2023",
+        bullets: [
+          "Codage from scratch d'algorithmes d'optimisation sous contraintes et de regression en Python et NumPy.",
+          "Entrainement d'un classifieur KNN sur images camera pour guider un bras robotise sur ligne de production."
+        ],
+        tags: ["Python", "NumPy", "Optimisation", "Vision KNN", "Robotique"]
+      },
+      {
+        category: "robotics",
+        categoryLabel: "Etudes d'Ingenierie & Robotique",
+        title: "Etude du robot pompier Colossus - Projet academique",
+        subtitle: "Dimensionnement batteries, courroies et pompe",
+        period: "Sep 2021 - Juin 2022",
+        bullets: [
+          "Dimensionnement des batteries, efforts de courroies et pompe a eau du robot intervenu a Notre-Dame.",
+          "Estimation de la puissance de pompe requise pour atteindre les ~45 m de la toiture."
+        ],
+        tags: ["Hydraulique", "Dimensionnement", "Transmission", "Batteries"]
+      },
+      {
+        category: "robotics",
+        categoryLabel: "Etudes d'Ingenierie & Robotique",
+        title: "Drone de mesure basse altitude - Projet academique",
+        subtitle: "Mecanique du vol et optimisation d'aile",
+        period: "Sep 2020 - Juin 2021",
+        bullets: [
+          "Modelisation du vol par equations du mouvement et calcul de portance.",
+          "Optimisation numerique du profil d'aile a partir des equations de portance."
+        ],
+        tags: ["Aerodynamique", "Mecanique du Vol", "Optimisation Numerique", "Drone"]
+      }
+    ],
+    awards: [
+      {
+        title: "Hackathon AMJE Defense",
+        rank: "2e / 41 equipes",
+        period: "Oct 2025 - Nov 2025",
+        bullets: [
+          "Finaliste face a Centrale Lyon et l'ENS Paris-Saclay sur la reindustrialisation de l'industrie de defense.",
+          "Resolution de defis proposes par ALTEN et la Fondation Arts et Metiers sur les jumeaux numeriques."
+        ]
+      },
+      {
+        title: "Hackathon Gadz'athon",
+        rank: "1er / 30 equipes",
+        period: "Juin 2024",
+        bullets: [
+          "1er prix pour la conception d'un atelier de reparation et reemploi pour entreprises, presente a des sponsors industriels.",
+          "Resolution d'un cas reel en 3 jours avec des partenaires tels qu'Alstom, EDF, Hermes et L'Oreal."
+        ]
+      },
+      {
+        title: "Coupe de France de Robotique",
+        rank: "~50 equipes",
+        period: "Sep 2014 - Mai 2015",
+        bullets: [
+          "Participation en matchs chronometres face a environ 50 equipes d'ecoles, universites et clubs.",
+          "Contribution a la conception et programmation d'un robot semi-autonome (gobelets, claps, marches)."
+        ]
+      }
+    ],
+    leadership: [
+      {
+        org: "Scouts d'Europe",
+        role: "Chef Scout (certifie CEP1)",
+        period: "Sep 2008 - Dec 2026",
+        bullets: [
+          "Encadrement d'une meute de 24 enfants : activites hebdomadaires et camps en tant que chef certifie CEP1.",
+          "18 ans aux Scouts Unitaires de France, dont 3 ans comme chef et 2 ans comme tresorier de clan."
+        ]
+      },
+      {
+        org: "Gadz'Space - Arts et Metiers ParisTech",
+        role: "Vice-President - Association Aerospatiale Etudiante",
+        period: "Jan 2023 - Sep 2024",
+        bullets: [
+          "Co-direction de l'association et coordination des equipes etudiantes dans les programmes CNES CSpace et PERSEUS.",
+          "Re-conception et usinage d'un injecteur coaxial Pintle pour une fusee experimentale PERSEUS en appliquant le DFM."
+        ]
+      },
+      {
+        org: "AEG - Arts et Metiers ParisTech",
+        role: "Responsable Securite - Gala Etudiant",
+        period: "Sep 2023 - Juin 2024",
+        bullets: [
+          "Pilotage de la securite d'un gala de 3 000 participants sur 6 mois, du plan de site a la certification.",
+          "Coordination des equipes securite, vigiles, prestataires, pompiers et mairie."
+        ]
+      },
+      {
+        org: "Fondation La main a la pate",
+        role: "Benevole Mediation Scientifique",
+        period: "Sep 2022 - Juin 2023",
+        bullets: [
+          "Animation d'ateliers scientifiques pratiques en classes de maternelle pour initier a la physique et la mecanique.",
+          "Creation d'experiences simples : voitures a friction et boite magique optique."
+        ]
+      }
+    ],
+    skillFilters: [
+      { id: "all", label: "Tout" },
+      { id: "cad_plm", label: "CAO & PLM" },
+      { id: "design", label: "Conception & CAE" },
+      { id: "manufacturing", label: "Fabrication" },
+      { id: "software_ai", label: "Logiciel & IA" }
+    ],
+    skillGroups: [
+      {
+        id: "cad_plm",
+        title: "CAO & PLM",
+        items: [
+          { name: "CATIA V5 (Solid, Surface, Parts)", core: true },
+          { name: "Siemens NX", core: true },
+          { name: "Teamcenter", core: true },
+          { name: "3DEXPERIENCE", core: true },
+          { name: "FreeCAD", core: true },
+          { name: "Fusion 360", core: false },
+          { name: "Onshape", core: false }
+        ]
+      },
+      {
+        id: "design",
+        title: "Conception & Simulation",
+        items: [
+          { name: "CAO parametrique", core: true },
+          { name: "Automatisation & validation CAO", core: true },
+          { name: "GD&T / Cotation ISO GPS", core: true },
+          { name: "Abaqus FEA", core: false },
+          { name: "MATLAB / Simulink", core: false }
+        ]
+      },
+      {
+        id: "manufacturing",
+        title: "Fabrication & Materiel",
+        items: [
+          { name: "PowerMill FAO", core: true },
+          { name: "Fusion 360 FAO", core: true },
+          { name: "Usinage CNC 5 axes", core: false },
+          { name: "Tolerie", core: false },
+          { name: "KiCad (conception PCB)", core: false },
+          { name: "CES EduPack", core: false }
+        ]
+      },
+      {
+        id: "software_ai",
+        title: "Logiciel, Data & IA",
+        items: [
+          { name: "Python", core: true },
+          { name: "Workflows LLM", core: true },
+          { name: "Agents de codage IA", core: true },
+          { name: "Ollama (LLM locaux)", core: true },
+          { name: "C / C++", core: false },
+          { name: "SQL", core: false },
+          { name: "Git / GitLab CI/CD", core: true },
+          { name: "Power BI & Power Query", core: true }
+        ]
+      }
+    ],
+    languages: [
+      { name: "Francais", level: "C2 - Langue maternelle", pct: 100 },
+      { name: "Anglais", level: "C1 - TOEIC", pct: 92 },
+      { name: "Allemand", level: "C1 - TestDaF (KIT & DLR)", pct: 90 },
+      { name: "Italien", level: "C1 - Courant", pct: 86 }
+    ],
+    certifications: [
+      "TOEIC (Anglais C1 certifie)",
+      "TestDaF (Allemand C1 certifie)",
+      "PSC1 & EPI (Secourisme et incendie)",
+      "Permis de conduire B",
+      "Citoyen UE/AELE - Eligible Permis B suisse sans quota"
+    ],
+    interests: {
+      domainsLabel: "Ingenierie & Domaines",
+      domains: ["Fusees", "Robotique", "IA", "Technologie", "Souverainete industrielle", "Finance & entrepreneuriat", "Actualite economique", "Lecture"],
+      sportsLabel: "Sports & Arts",
+      sports: ["Judo", "Course a pied", "Cyclisme", "Natation", "Echecs", "Theatre d'improvisation"]
+    },
+    contact: {
+      title: "Disponible des mars 2027 partout en Suisse",
+      body: "Ouvert aux postes en CDI en Conception Mecanique, R&D, Automatisation CAO, Robotique, Industrialisation ou Product Engineering a Zurich, Vaud, Geneve, Bale, Zoug, Neuchatel ou Berne.",
+      primaryBtn: "Envoyer un email",
+      secondaryBtn: "Profil LinkedIn",
+      cvBtn: "Telecharger le CV 1 page"
+    }
+  },
+
+  de: {
+    brandSub: "Ingenieur-Portfolio",
+    nav: [
+      { href: "#experience", label: "Erfahrung" },
+      { href: "#education", label: "Ausbildung" },
+      { href: "#projects", label: "Projekte" },
+      { href: "#leadership", label: "Auszeichnungen" },
+      { href: "#skills", label: "Kompetenzen" },
+      { href: "#contact", label: "Kontakt" }
+    ],
+    hero: {
+      availability: "Abschluss Marz 2027 | Suche Festanstellung in der Schweiz",
+      permit: "EU/EFTA-Buerger | Bewilligung B ohne Kontingent",
+      title: "Maschinenbau-, System- & KI-gestuetzter CAD-Automatisierungsingenieur",
+      location: "Doppelmaster KIT (M.Sc.) & Arts et Metiers ParisTech (M.Eng.) | Umzug in die Schweiz",
+      summary: "Mehrsprachiger Maschinenbauingenieur, von Natur aus neugierig und stets bestrebt, weiterzudenken. Strukturiert und sorgfaeltig loese ich komplexe Aufgaben und fasse Ergebnisse klar zusammen. Durch starke Teamfaehigkeit integriere ich mich schnell. Ab Marz 2027 suche ich eine Festanstellung in der Schweiz.",
+      pdfFile: "assets/CV_Thibault_GINDRE_DE.pdf",
+      pdfLabel: "1-Seiten-Lebenslauf laden (DE)",
+      fullPdfFile: "assets/CV_Thibault_GINDRE_EN_2pages.pdf",
+      fullPdfLabel: "Ausfuehrlicher 2-Seiten-CV (EN)",
+      emailLabel: "Direkt per E-Mail",
+      linkedinLabel: "LinkedIn",
+      printLabel: "A4 Drucken"
+    },
+    quickFacts: [
+      { value: "~1.300 -> 100", label: "CAD-Eingabeparameter durch KI-Regelwerk am DLR reduziert" },
+      { value: "~50 / Tag", label: "Fahrzeugkonzepte taeglich durch KI-Agenten exploriert" },
+      { value: "31 WVTA", label: "Typgenehmigungsregeln automatisch am 3D-Modell geprueft" },
+      { value: "4 Sprachen", label: "Franzoesisch C2, Englisch C1, Deutsch C1, Italienisch C1" }
+    ],
+    cadStudio: {
+      kicker: "LIVE 3D-INGENIEUR-VIEWPORT",
+      title: "Interaktives Parametrisches CAD & Digitale Zwillinge",
+      subtitle: "Erkunden Sie 3 prozedurale 3D-Modelle aus meiner DLR-Masterarbeit, der PERSEUS-Raketenentwicklung und 5-Achs-CNC-Bearbeitung. Zum Drehen ziehen und Parameter live anpassen.",
+      sweepBtn: "KI-Agenten-Sweep",
+      wireframeBtn: "Roentgen / Schattiert",
+      resetViewBtn: "3D-Ansicht Reset",
+      dragHint: "Ziehen fuer 3D-Orbit",
+      models: [
+        {
+          id: "dlr_car",
+          tabLabel: "01 / DLR KI-Fahrzeug (WVTA)",
+          badge: "DLR & KIT Masterarbeit",
+          status: "WVTA 31/31 OK",
+          caption: "Wissensbasiertes Fahrzeugkonzept mit Echtzeit-Anpassung von Batteriepack und H2-Tanks.",
+          param1Label: "Aero-Dachlinie & Woelbung",
+          param2Label: "Radstand & H2-Packaging",
+          hudLabels: [
+            { key: "Aktive Parameter", val: "100 -> ~1.300 abgeleitet" },
+            { key: "H2 + Batterie-Fit", val: "Echtzeit-Packaging" },
+            { key: "WVTA-Regeln", val: "31 / 31 ERFUELLT" }
+          ]
+        },
+        {
+          id: "pintle_injector",
+          tabLabel: "02 / Raketen-Pintle-Injektor",
+          badge: "CNES PERSEUS & Latitude",
+          status: "KOAXIALFLUSS OK",
+          caption: "270-Grad-Schnittansicht einer Raketenbrennkammer mit koaxialem Pintle-Injektor und Stroemung.",
+          param1Label: "Pintle-Hub / Ringspalt",
+          param2Label: "Duesenexpansion & Drall",
+          hudLabels: [
+            { key: "Architektur", val: "Koaxial-Pintle (DFM)" },
+            { key: "Treibstofffluss", val: "Drall + Axialstrahl" },
+            { key: "Kampagnen", val: "PERSEUS & Pruefstand" }
+          ]
+        },
+        {
+          id: "cnc_5axis",
+          tabLabel: "03 / 5-Achs-CNC-Bahn",
+          badge: "Fusion 360 & PowerMill CAM",
+          status: "KOLLISIONSFREI",
+          caption: "Gedrehte Freiform-Helixflaeche mit live animiertem 5-Achs-Fraeskopf entlang der Normalen.",
+          param1Label: "Helix-Steigung / Torsion",
+          param2Label: "Profil-Nuttiefe",
+          hudLabels: [
+            { key: "Kinematik", val: "Simultan 5-Achsig" },
+            { key: "Oberflaeche", val: "Freiform-Helixspline" },
+            { key: "Kollisionscheck", val: "Geprueft & Frei" }
+          ]
+        }
+      ]
+    },
+    sections: {
+      experienceTitle: "Berufserfahrung",
+      experienceSubtitle: "Angewandte Luft- und Raumfahrt-F&E, Raketentriebwerk-Pruefstaende und industrielle Leistungsoptimierung.",
+      educationTitle: "Ausbildung",
+      educationSubtitle: "Deutsch-franzoesischer Doppelmaster im Maschinenbau und Wirtschaftsingenieurwesen.",
+      projectsTitle: "Ingenieurprojekte",
+      projectsSubtitle: "8 Praxisprojekte aus Konstruktion & Fertigung, KI & Automatisierung sowie Robotik. Klicken zum Aufklappen.",
+      leadershipTitle: "Auszeichnungen & Engagement",
+      leadershipSubtitle: "Hackathon-Podien, Leitung des Raumfahrtvereins, Veranstaltungssicherheit und Pfadfinderleitung.",
+      awardsHeading: "Preise & Wettbewerbe",
+      volunteeringHeading: "Fuehrung & Ehrenamt",
+      skillsTitle: "Kompetenzen & Werkzeuge",
+      skillsSubtitle: "CAD/PLM, Konstruktion & Simulation, Fertigung, Software und KI-Workflows.",
+      skillSearchPlaceholder: "Nach CATIA, Siemens NX, Python, FreeCAD, Ollama filtern...",
+      languagesTitle: "Sprachen, Zertifikate & Interessen",
+      langCardTitle: "Sprachen (GER)",
+      certCardTitle: "Zertifikate & Nachweise",
+      interestsCardTitle: "Interessen, Sport & Kultur"
+    },
+    expFilters: [
+      { id: "all", label: "Alle" },
+      { id: "cad_ai", label: "KI & CAD-Automatisierung" },
+      { id: "testing", label: "Pruefstaende" },
+      { id: "industrial", label: "Produktion & Daten" }
+    ],
+    experiences: [
+      {
+        categories: ["cad_ai"],
+        role: "Masterarbeit - AI-Driven Design Engineer",
+        company: "Deutsches Zentrum fuer Luft- und Raumfahrt (DLR) & KIT",
+        sector: "Raumfahrtindustrie",
+        period: "Sep 2026 - Mar 2027",
+        location: "Stuttgart, Deutschland",
+        bullets: [
+          "Entwicklung eines wissensbasierten KI-Systems in Python und FreeCAD gemaess 11 ISO-, SAE- und UN-ECE-Normen.",
+          "Reduktion der Eingabeparameter fuer ein Fahrzeugkonzept von ~1.300 auf ~100 durch automatische Regelableitung.",
+          "Exploration von ~50 Fahrzeugformen pro Tag mit KI-Agenten samt angepasstem Batterie- und Wasserstofftank-Packaging.",
+          "Fruehzeitige Erkennung von Zulassungsproblemen durch Pruefung des 3D-Modells gegen 31 WVTA-Vorschriften."
+        ],
+        tags: ["Python", "FreeCAD", "KI-Agenten", "Parametrisches CAD", "ISO / SAE / UN ECE", "WVTA"]
+      },
+      {
+        categories: ["testing"],
+        role: "Praktikum - Pruefstandsingenieur",
+        company: "Latitude",
+        sector: "Raumfahrtindustrie",
+        period: "Aug 2025 - Okt 2025",
+        location: "Reims, Frankreich",
+        bullets: [
+          "Montage, Verkabelung und Druckpruefung von Fluid- und Pneumatikleitungen fuer Raketentriebwerk-Pruefstaende.",
+          "Instrumentierung mit Druck-, Temperatur- und Durchflusssensoren fuer die Echtzeitueberwachung.",
+          "Ursachenanalyse von Stoerungen direkt vor Ort und Erstellung von Fehlerberichten fuer das Konstruktionsteam.",
+          "Standardisierung von Montage und Wartung der Pruefstaende durch Qualitaetskontrollen."
+        ],
+        tags: ["Pruefstaende", "Hoch-/Niederdruck-Fluide", "Pneumatik", "Sensorik", "Fehleranalyse", "Qualitaet"]
+      },
+      {
+        categories: ["industrial"],
+        role: "Praktikum - Industrial Performance Engineer",
+        company: "Latitude",
+        sector: "Raumfahrtindustrie",
+        period: "Sep 2024 - Jan 2025",
+        location: "Reims, Frankreich",
+        bullets: [
+          "Aufbau abteilungsuebergreifender Power-BI-Tools zur Sichtbarmachung von Engpaessen in Team-Reviews.",
+          "Einfuehrung einer Projekt- und Produktionsplanungssoftware zur Aufgaben- und Fertigungsverfolgung.",
+          "Automatisierung des Investoren-Finanzreportings mit Power Query (Zeitersparnis von ~2 Tagen auf ~2 Stunden).",
+          "Analyse von Personalkosten und Fluktuation in einem ~150-koepfigen Scale-up ueber Dashboards."
+        ],
+        tags: ["Power BI", "Power Query", "Produktionsplanung", "KPI-Dashboards", "Industrieprozesse"]
+      }
+    ],
+    education: [
+      {
+        school: "Karlsruher Institut fuer Technologie (KIT)",
+        degree: "Master of Science (M.Sc.) - Maschinenbau",
+        period: "Sep 2024 - Mar 2027",
+        location: "Karlsruhe, Deutschland",
+        summary: "Deutsch-franzoesischer Doppelmaster mit Fokus auf Mikrosystemtechnik, Engineering Data Science, Sicherheitstechnik und globale Produktion.",
+        courses: [
+          "Modellbildung, Simulation & Konstruktion",
+          "Engineering Data Science",
+          "Mathematische Methoden",
+          "Mikrosystemtechnik & Fertigung",
+          "Nanotechnologie",
+          "Sicherheitstechnik (CE / ISO 12100)",
+          "Global Production",
+          "Supply Chain",
+          "Intralogistik",
+          "Lagertechnik"
+        ]
+      },
+      {
+        school: "Arts et Metiers ParisTech (ENSAM)",
+        degree: "Master of Engineering (M.Eng.) - Maschinenbau & Produktionstechnik",
+        period: "Sep 2022 - Mar 2027",
+        location: "Lille & Paris, Frankreich",
+        summary: "Breites franzoesisches Ingenieurstudium mit Schwerpunkt Produktentwicklung, CAD, FEM, Fertigungsverfahren, Automatisierung und Management.",
+        courses: [
+          "Produktentwicklung",
+          "CAD & Systemkonstruktion",
+          "Finite-Elemente-Analyse (FEM)",
+          "Festkoerpermechanik",
+          "Werkstoffkunde",
+          "Additive Fertigung",
+          "Elektronik & Automatisierung",
+          "Informatik",
+          "Thermodynamik",
+          "Stroemungsmechanik",
+          "Management"
+        ]
+      },
+      {
+        compact: true,
+        school: "Lycee Marie Curie",
+        degree: "CPGE Physik & Technologie (PT) - Vorbereitungsklassen fuer Grandes Ecoles",
+        period: "Sep 2019 - Jul 2022",
+        location: "Nogent-sur-Oise (Oise), Frankreich",
+        summary: "Intensives naturwissenschaftliches Grundstudium in Mathematik, Physik, Ingenieurwissenschaften und Konstruktion.",
+        courses: []
+      }
+    ],
+    projectFilters: [
+      { id: "all", label: "Alle (8)" },
+      { id: "mechanical", label: "Konstruktion & CAM" },
+      { id: "ai_software", label: "KI & Automatisierung" },
+      { id: "robotics", label: "Studien & Robotik" }
+    ],
+    projects: [
+      {
+        category: "mechanical",
+        categoryLabel: "Konstruktion & Fertigung",
+        title: "Miniatur-Dampfkesselbau - Arts et Metiers ParisTech",
+        subtitle: "CAD/CAM, Zerspanung & Projektbudget",
+        period: "Sep 2023 - Dez 2026",
+        bullets: [
+          "Modellierung des Dampfkessels und seines Stahlrahmens in Onshape als Abschlussprojekt des Jahrgangs.",
+          "Budget- und Beschaffungsverantwortung sowie Zerspanung von Gussteilen mit CATIA V5 und PowerMill."
+        ],
+        tags: ["Onshape", "CATIA V5", "PowerMill CAM", "Gussbearbeitung", "Beschaffung"]
+      },
+      {
+        category: "mechanical",
+        categoryLabel: "Konstruktion & Fertigung",
+        title: "Automatisierter Medikamentenspender - KIT",
+        subtitle: "Produktentwicklung & Elektromechanik",
+        period: "Okt 2025 - Mar 2026",
+        bullets: [
+          "Konstruktion und Bau eines Funktionsprototyps in 6 Monaten von der 3D-CAD-Baugruppe bis zum Rapid Prototyping.",
+          "Umsetzung von Nutzer- und Sicherheitsanforderungen in elektromechanische Aktorik am Demonstrator."
+        ],
+        tags: ["3D-CAD", "Rapid Prototyping", "Elektromechanik", "Sicherheit"]
+      },
+      {
+        category: "mechanical",
+        categoryLabel: "Konstruktion & Fertigung",
+        title: "Gedrehter Holzgehstock - Arts et Metiers ParisTech",
+        subtitle: "Freiform-CAD & 5-Achs-Fraesen",
+        period: "Mar 2023 - Jun 2023",
+        bullets: [
+          "Freiformmodellierung in Fusion 360 als Geschenk fuer einen Professor mit Behinderung.",
+          "Programmierung der erforderlichen 5-Achs-CNC-Fraesbahnen."
+        ],
+        tags: ["Fusion 360", "Freiform-CAD", "5-Achs-CNC", "CAM"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "KI, Software & Automatisierung",
+        title: "Selbstgehostetes KI-Labor - Eigenprojekt",
+        subtitle: "KI-gestuetzte Entwicklung & lokale Modelle",
+        period: "Sep 2025 - Dez 2026",
+        bullets: [
+          "Aufbau einer Private Cloud mit lokalen LLMs ueber Ollama, sodass Code und Ingenieurdaten lokal bleiben.",
+          "Einsatz von KI-Coding-Agenten auf lokalen Modellen zur schnelleren Entwicklung von Python-Tools."
+        ],
+        tags: ["Ollama", "Lokale LLMs", "KI-Agenten", "Python", "Private Cloud"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "KI, Software & Automatisierung",
+        title: "Ueberwachungssystem fuer Fertigungslinie - Arts et Metiers ParisTech",
+        subtitle: "Sensorik, Embedded C/C++ & SQL",
+        period: "Sep 2024 - Jun 2025",
+        bullets: [
+          "Integration von Sensoren, Arduino-C/C++-Boards und SQL-Datenbankserver in eine durchgaengige Datenkette.",
+          "Echtzeitdarstellung von Zykluszeiten und Anomalien in einem Web-Dashboard."
+        ],
+        tags: ["Arduino C/C++", "Sensorik", "SQL", "Web-Dashboard", "IoT"]
+      },
+      {
+        category: "ai_software",
+        categoryLabel: "KI, Software & Automatisierung",
+        title: "Optimierungs- und ML-Solver - Arts et Metiers ParisTech",
+        subtitle: "Python, NumPy & Roboter-Vision",
+        period: "Sep 2022 - Jan 2023",
+        bullets: [
+          "Implementierung von Optimierungs- und Regressionsalgorithmen von Grund auf in Python und NumPy.",
+          "Training einer KNN-Objekterkennung auf Kamerabildern zur Fuehrung eines Roboterarms."
+        ],
+        tags: ["Python", "NumPy", "Optimierung", "KNN-Vision", "Robotik"]
+      },
+      {
+        category: "robotics",
+        categoryLabel: "Ingenieurstudien & Robotik",
+        title: "Studie zum Loeschroboter Colossus - Studienprojekt",
+        subtitle: "Batterie-, Riemen- & Pumpenauslegung",
+        period: "Sep 2021 - Jun 2022",
+        bullets: [
+          "Auslegung von Batterien, Riemenkraeften und Wasserpumpe des Notre-Dame-Loeschroboters.",
+          "Abschaetzung der noetigen Pumpenleistung fuer das ~45 m hohe Kathedralendach."
+        ],
+        tags: ["Hydraulik", "Auslegung", "Antriebstechnik", "Batterien"]
+      },
+      {
+        category: "robotics",
+        categoryLabel: "Ingenieurstudien & Robotik",
+        title: "Tiefflug-Messdrohne - Studienprojekt",
+        subtitle: "Flugmechanik & Fluegeloptimierung",
+        period: "Sep 2020 - Jun 2021",
+        bullets: [
+          "Flugmodellierung mittels Bewegungsgleichungen und Auftriebsberechnungen.",
+          "Numerische Optimierung der Fluegelgeometrie durch Loesen der Auftriebsgleichungen."
+        ],
+        tags: ["Aerodynamik", "Flugmechanik", "Numerische Optimierung", "Drohne"]
+      }
+    ],
+    awards: [
+      {
+        title: "AMJE Defense Hackathon",
+        rank: "2. Platz / 41 Teams",
+        period: "Okt 2025 - Nov 2025",
+        bullets: [
+          "Finale gegen Centrale Lyon und ENS Paris-Saclay zur Reindustrialisierung der Verteidigungsindustrie.",
+          "Bearbeitung von Challenges von ALTEN und der Stiftung Arts et Metiers zu digitalen Zwillingen."
+        ]
+      },
+      {
+        title: "Gadz'athon Hackathon",
+        rank: "1. Platz / 30 Teams",
+        period: "Jun 2024",
+        bullets: [
+          "Erster Preis fuer das Konzept einer Reparatur- und Wiederverwendungswerkstatt fuer Unternehmen.",
+          "Loesung einer realen Industrieaufgabe in 3 Tagen mit Partnern wie Alstom, EDF, Hermes und L'Oreal."
+        ]
+      },
+      {
+        title: "Franzoesischer Robotik-Cup",
+        rank: "~50 Teams",
+        period: "Sep 2014 - Mai 2015",
+        bullets: [
+          "Wettbewerb gegen rund 50 Schul-, Hochschul- und Vereinsteams in zeitbegrenzten Matches.",
+          "Mitentwicklung und Programmierung eines teilautonomen Roboters."
+        ]
+      }
+    ],
+    leadership: [
+      {
+        org: "Scouts d'Europe",
+        role: "Pfadfinderleiter (CEP1-zertifiziert)",
+        period: "Sep 2008 - Dez 2026",
+        bullets: [
+          "Leitung einer 24-koepfigen Gruppe inkl. woechentlicher Aktivitaeten und Lager als CEP1-zertifizierter Leiter.",
+          "18 Jahre bei den Scouts Unitaires de France, davon 3 Jahre als Leiter und 2 Jahre als Kassenwart."
+        ]
+      },
+      {
+        org: "Gadz'Space - Arts et Metiers ParisTech",
+        role: "Vizepraesident - Studentischer Raumfahrtverein",
+        period: "Jan 2023 - Sep 2024",
+        bullets: [
+          "Mitleitung des Vereins und Koordination studentischer Teams in den CNES-Programmen CSpace und PERSEUS.",
+          "Neukonstruktion und Fertigung eines koaxialen Pintle-Injektors fuer eine PERSEUS-Experimentalrakete nach DFM."
+        ]
+      },
+      {
+        org: "AEG - Arts et Metiers ParisTech",
+        role: "Sicherheitsleiter - Studentengala",
+        period: "Sep 2023 - Jun 2024",
+        bullets: [
+          "Sicherheitsverantwortung fuer eine Gala mit 3.000 Gaesten ueber 6 Monate bis zur Abnahme.",
+          "Koordination von Sicherheitsteams, Dienstleistern, Feuerwehr und Stadtverwaltung."
+        ]
+      },
+      {
+        org: "Fondation La main a la pate",
+        role: "Ehrenamtlicher MINT-Mentor",
+        period: "Sep 2022 - Jun 2023",
+        bullets: [
+          "Durchfuehrung praktischer Wissenschafts-Workshops fuer Kindergartenkinder zu Physik und Mechanik.",
+          "Entwicklung einfacher Experimente wie Reibungsautos und einer optischen Zauberbox."
+        ]
+      }
+    ],
+    skillFilters: [
+      { id: "all", label: "Alle" },
+      { id: "cad_plm", label: "CAD & PLM" },
+      { id: "design", label: "Konstruktion & CAE" },
+      { id: "manufacturing", label: "Fertigung" },
+      { id: "software_ai", label: "Software & KI" }
+    ],
+    skillGroups: [
+      {
+        id: "cad_plm",
+        title: "CAD & PLM",
+        items: [
+          { name: "CATIA V5 (Solid, Surface, Parts)", core: true },
+          { name: "Siemens NX", core: true },
+          { name: "Teamcenter", core: true },
+          { name: "3DEXPERIENCE", core: true },
+          { name: "FreeCAD", core: true },
+          { name: "Fusion 360", core: false },
+          { name: "Onshape", core: false }
+        ]
+      },
+      {
+        id: "design",
+        title: "Konstruktion & Simulation",
+        items: [
+          { name: "Parametrisches CAD", core: true },
+          { name: "CAD-Automatisierung & Validierung", core: true },
+          { name: "GD&T / ISO GPS", core: true },
+          { name: "Abaqus FEA", core: false },
+          { name: "MATLAB / Simulink", core: false }
+        ]
+      },
+      {
+        id: "manufacturing",
+        title: "Fertigung & Hardware",
+        items: [
+          { name: "PowerMill CAM", core: true },
+          { name: "Fusion 360 CAM", core: true },
+          { name: "5-Achs-CNC-Fraesen", core: false },
+          { name: "Blechbearbeitung", core: false },
+          { name: "KiCad PCB-Design", core: false },
+          { name: "CES EduPack", core: false }
+        ]
+      },
+      {
+        id: "software_ai",
+        title: "Software, Daten & KI",
+        items: [
+          { name: "Python", core: true },
+          { name: "LLM-Workflows", core: true },
+          { name: "KI-Coding-Agenten", core: true },
+          { name: "Ollama (Lokale LLMs)", core: true },
+          { name: "C / C++", core: false },
+          { name: "SQL", core: false },
+          { name: "Git / GitLab CI/CD", core: true },
+          { name: "Power BI & Power Query", core: true }
+        ]
+      }
+    ],
+    languages: [
+      { name: "Franzoesisch", level: "C2 - Muttersprache", pct: 100 },
+      { name: "Englisch", level: "C1 - TOEIC", pct: 92 },
+      { name: "Deutsch", level: "C1 - TestDaF (KIT & DLR)", pct: 90 },
+      { name: "Italienisch", level: "C1 - Fliessend", pct: 86 }
+    ],
+    certifications: [
+      "TOEIC (Englisch C1 zertifiziert)",
+      "TestDaF (Deutsch C1 zertifiziert)",
+      "PSC1 & EPI (Erste Hilfe & Brandschutz)",
+      "Fuehrerschein Klasse B",
+      "EU/EFTA-Buerger - Schweizer Bewilligung B ohne Kontingent"
+    ],
+    interests: {
+      domainsLabel: "Technik & Themen",
+      domains: ["Raketenbau", "Robotik", "KI", "Technologie", "Industrielle Souveraenitaet", "Finanzen & Unternehmertum", "Wirtschaft", "Lesen"],
+      sportsLabel: "Sport & Kunst",
+      sports: ["Judo", "Laufen", "Radfahren", "Schwimmen", "Schach", "Improvisationstheater"]
+    },
+    contact: {
+      title: "Ab Marz 2027 in der gesamten Schweiz verfuegbar",
+      body: "Offen fuer Festanstellungen in Konstruktion, F&E, CAD-Automatisierung, Robotik, Industrialisierung oder Product Engineering in Zuerich, Waadt, Genf, Basel, Zug, Neuenburg oder Bern.",
+      primaryBtn: "E-Mail senden",
+      secondaryBtn: "Auf LinkedIn vernetzen",
+      cvBtn: "1-Seiten-Lebenslauf laden"
     }
   }
 };

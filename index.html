@@ -1,213 +1,329 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thibault Gindre | Mechanical, Systems &amp; CAD Automation Engineer</title>
+  <title>Thibault Gindre | Mechanical, AI-Driven Design &amp; CAD Automation Engineer</title>
+  <meta name="description" content="Multilingual Mechanical Engineer (KIT M.Sc. &amp; Arts et Metiers M.Eng.) specializing in AI-driven CAD automation, test benches, and mechanical design. Seeking a full-time role in Switzerland from March 2027." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
-  <div class="deco-backdrop no-print" aria-hidden="true"></div>
-  <div class="top-accent-bar"></div>
+  <!-- 3D Spatial Canvas + Ambient Orbs + Cursor Glow -->
+  <div class="aui-bg-layer no-print" aria-hidden="true">
+    <canvas id="bgCanvas3d" class="bg-canvas-3d"></canvas>
+    <div class="aui-dot-grid"></div>
+    <div class="aui-orb aui-orb-1"></div>
+    <div class="aui-orb aui-orb-2"></div>
+    <div class="aui-orb aui-orb-3"></div>
+    <div class="aui-cursor-glow" id="cursorGlow"></div>
+  </div>
 
-  <nav class="navbar no-print" aria-label="Primary navigation">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-mark">
-          <span class="brand-diamond"></span>
-          <span class="brand-initials">TG</span>
-        </span>
-        <span class="brand-meta">
-          <span class="brand-text">THIBAULT GINDRE</span>
-          <span class="brand-sub">ENGINEERING PORTFOLIO</span>
+  <!-- Top scroll progress laser hairline -->
+  <div class="aui-scroll-progress no-print" aria-hidden="true">
+    <div class="aui-scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Floating Glass Header -->
+  <header class="aui-header no-print">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Thibault Gindre home">
+        <span class="brand-badge">TG</span>
+        <span class="brand-copy">
+          <span class="brand-name">Thibault Gindre</span>
+          <span class="brand-role" id="brandSub">Engineering Portfolio</span>
         </span>
       </a>
-      <div class="nav-links" id="navLinks"></div>
-      <div class="lang-switcher" role="group" aria-label="Language switcher">
-        <button class="lang-btn" data-lang="en" type="button">EN</button>
-        <button class="lang-btn" data-lang="fr" type="button">FR</button>
-        <button class="lang-btn" data-lang="de" type="button">DE</button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation"></nav>
+
+      <div class="header-controls">
+        <!-- Sliding pill language switcher -->
+        <div class="aui-segmented" id="langSegmented" role="group" aria-label="Language switcher">
+          <span class="aui-segmented-thumb" aria-hidden="true"></span>
+          <button class="aui-seg-btn" data-lang="en" type="button">EN</button>
+          <button class="aui-seg-btn" data-lang="fr" type="button">FR</button>
+          <button class="aui-seg-btn" data-lang="de" type="button">DE</button>
+        </div>
+
+        <!-- Circular Ripple Theme Toggle -->
+        <button id="themeToggle" class="aui-icon-btn" type="button" aria-label="Toggle dark or light mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
       </div>
     </div>
-  </nav>
+  </header>
 
   <main id="top" class="container main-content">
-    <!-- Executive Sober Art Deco Hero -->
-    <section class="hero-card" id="profile">
-      <!-- Subtle Architectural Engraved Sunburst -->
-      <svg class="hero-sunburst no-print" viewBox="0 0 600 420" fill="none" aria-hidden="true">
-        <g stroke="url(#brassEngrave)" stroke-width="0.85" opacity="0.24">
-          <circle cx="485" cy="150" r="88" />
-          <circle cx="485" cy="150" r="136" />
-          <circle cx="485" cy="150" r="192" />
-          <line x1="485" y1="0" x2="485" y2="420" />
-          <line x1="240" y1="150" x2="600" y2="150" />
-          <line x1="310" y1="-25" x2="600" y2="265" />
-          <line x1="310" y1="325" x2="600" y2="35" />
-        </g>
-        <defs>
-          <linearGradient id="brassEngrave" x1="260" y1="0" x2="600" y2="420" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#0f223d" stop-opacity="0.18" />
-            <stop offset="0.55" stop-color="#b08a3e" stop-opacity="0.7" />
-            <stop offset="1" stop-color="#b08a3e" stop-opacity="0.15" />
-          </linearGradient>
-        </defs>
-      </svg>
-
-      <div class="deco-corner tl"></div>
-      <div class="deco-corner tr"></div>
-      <div class="deco-corner bl"></div>
-      <div class="deco-corner br"></div>
-
+    <!-- Hero Surface -->
+    <section class="hero-card aui-card aui-reveal" id="profile" data-spotlight>
       <div class="hero-grid">
-        <div class="hero-info">
-          <div class="status-badges">
-            <span class="badge badge-primary" id="badgeAvailability"></span>
-            <span class="badge badge-success" id="badgePermit"></span>
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <span class="aui-pill aui-pill-live" id="badgeAvailability">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span class="pill-text"></span>
+            </span>
+            <span class="aui-pill aui-pill-neutral" id="badgePermit"></span>
           </div>
 
-          <h1 id="heroName">THIBAULT GINDRE</h1>
-          <div class="hero-rule">
-            <span class="rule-line"></span>
-            <span class="rule-diamond"></span>
-            <span class="rule-line short"></span>
-          </div>
-          <p class="hero-title" id="heroTitle"></p>
+          <h1 class="hero-name" id="heroName">Thibault Gindre</h1>
+          <p class="hero-headline" id="heroTitle"></p>
           <p class="hero-location" id="heroLocation"></p>
           <p class="hero-summary" id="heroSummary"></p>
 
           <div class="hero-actions no-print">
-            <a id="downloadPdfBtn" class="btn btn-primary" href="assets/CV_Thibault_GINDRE_EN.pdf" download>
-              Download 1-Page CV (PDF)
+            <a id="downloadPdfBtn" class="aui-btn aui-btn-primary aui-shimmer" data-magnetic href="assets/CV_Thibault_GINDRE_EN.pdf" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span class="btn-label">Download 1-Page CV</span>
             </a>
-            <a id="emailBtn" class="btn btn-outline" href="mailto:gindre92@gmail.com">Direct Email</a>
-            <a id="linkedinBtn" class="btn btn-outline" href="https://www.linkedin.com/in/thibault-gindre/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <button id="printBtn" class="btn btn-ghost" type="button">Print A4</button>
+            <a id="downloadFullPdfBtn" class="aui-btn aui-btn-secondary" data-magnetic href="assets/CV_Thibault_GINDRE_EN_2pages.pdf" download>
+              <span class="btn-label">2-Page Detailed CV</span>
+            </a>
+            <a id="emailBtn" class="aui-btn aui-btn-outline" data-magnetic href="mailto:gindre92@gmail.com">Email</a>
+            <a id="linkedinBtn" class="aui-btn aui-btn-outline" data-magnetic href="https://www.linkedin.com/in/thibault-gindre/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <button id="printBtn" class="aui-btn aui-btn-ghost" type="button">Print A4</button>
           </div>
 
-          <div class="contact-strip">
-            <a href="mailto:gindre92@gmail.com">gindre92@gmail.com</a>
-            <span class="sep">|</span>
-            <a href="tel:+33623992211">+33 6 23 99 22 11</a>
-            <span class="sep">|</span>
-            <a href="https://www.linkedin.com/in/thibault-gindre/" target="_blank" rel="noopener noreferrer">linkedin.com/in/thibault-gindre</a>
+          <div class="contact-inline">
+            <a href="mailto:gindre92@gmail.com" class="mono-link">gindre92@gmail.com</a>
+            <span class="dot-sep" aria-hidden="true">/</span>
+            <a href="tel:+33623992211" class="mono-link">+33 6 23 99 22 11</a>
+            <span class="dot-sep" aria-hidden="true">/</span>
+            <a href="https://www.linkedin.com/in/thibault-gindre/" target="_blank" rel="noopener noreferrer" class="mono-link">linkedin.com/in/thibault-gindre</a>
           </div>
         </div>
 
-        <div class="hero-photo-col">
-          <div class="portrait-frame">
-            <div class="portrait-ring outer"></div>
-            <div class="portrait-ring inner"></div>
-            <img src="assets/photo-profil.jpg" alt="Thibault Gindre" class="profile-photo" />
-            <div class="portrait-tag">ENSAM &middot; KIT &middot; DLR</div>
+        <!-- 3D Multi-Plane Holographic Portrait Rig -->
+        <div class="hero-media">
+          <div class="avatar-shell avatar-holo" data-tilt3d data-tilt-max="11" data-spotlight>
+            <svg class="avatar-reticle no-print" viewBox="0 0 240 240" aria-hidden="true">
+              <circle cx="120" cy="120" r="112" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="6 8" opacity="0.35" />
+              <circle cx="120" cy="120" r="102" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="28 18 6 18" opacity="0.55" />
+              <path d="M120 2v12M120 226v12M2 120h12M226 120h12" stroke="currentColor" stroke-width="1.5" opacity="0.7" />
+            </svg>
+            <div class="avatar-ring"></div>
+            <div class="avatar-frame">
+              <img src="assets/photo-profil.jpg" alt="Thibault Gindre" class="avatar-img" />
+              <div class="avatar-glare no-print" aria-hidden="true"></div>
+            </div>
+            <div class="avatar-caption" data-z="28">
+              <span class="mono-tag">KIT M.Sc.</span>
+              <span class="mono-tag">ENSAM M.Eng.</span>
+              <span class="mono-tag">DLR</span>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="quick-facts" id="quickFacts"></div>
+      <!-- Rolling 3D KPI Metrics Bar -->
+      <div class="metrics-grid" id="quickFacts"></div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- Interactive 3D Parametric CAD & Hardware Digital Twins Studio -->
+    <section class="section-block cad-showcase-section no-print" id="cad-showcase">
+      <div class="aui-card cad-studio-card aui-reveal" data-spotlight>
+        <div class="cad-studio-head">
+          <div class="section-title-group">
+            <span class="section-kicker" id="cadKicker">LIVE 3D ENGINEERING VIEWPORT</span>
+            <h2 id="cadTitle">Interactive Parametric CAD &amp; Hardware Digital Twins</h2>
+            <p class="section-sub" id="cadSubtitle"></p>
+          </div>
+          <div class="aui-segmented aui-segmented-wrap" id="cadModelTabs" role="tablist"></div>
+        </div>
+
+        <div class="cad-stage-wrap">
+          <canvas id="cadViewport" aria-label="Interactive 3D CAD Engineering Model"></canvas>
+
+          <!-- Blueprint corner reticles -->
+          <span class="cad-corner cad-corner-tl" aria-hidden="true"></span>
+          <span class="cad-corner cad-corner-tr" aria-hidden="true"></span>
+          <span class="cad-corner cad-corner-bl" aria-hidden="true"></span>
+          <span class="cad-corner cad-corner-br" aria-hidden="true"></span>
+
+          <!-- Top HUD Overlay -->
+          <div class="cad-hud-top">
+            <span class="cad-badge" id="cadModelBadge">DLR &amp; KIT Master's Thesis</span>
+            <span class="cad-status-pill" id="cadStatusPill">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span class="cad-status-text">WVTA 31/31 PASS</span>
+            </span>
+          </div>
+
+          <!-- Bottom-right Telemetry HUD -->
+          <div class="cad-hud-bottom">
+            <p class="cad-caption" id="cadCaption"></p>
+            <div class="cad-hud-metrics" id="cadHudMetrics"></div>
+          </div>
+
+          <!-- Orbit Hint Pill -->
+          <span class="cad-drag-hint" id="cadDragHint">Drag to orbit 3D</span>
+        </div>
+
+        <!-- Interactive Parametric Control Dock -->
+        <div class="cad-control-dock">
+          <div class="cad-sliders">
+            <label class="cad-slider-group" for="cadParam1">
+              <span class="cad-slider-head">
+                <span id="cadParam1Label">Aero Roofline &amp; Camber</span>
+                <span class="cad-slider-val" id="cadParam1Val">48%</span>
+              </span>
+              <input type="range" id="cadParam1" class="cad-range" min="0" max="100" value="48" />
+            </label>
+            <label class="cad-slider-group" for="cadParam2">
+              <span class="cad-slider-head">
+                <span id="cadParam2Label">Wheelbase &amp; H2 Packaging</span>
+                <span class="cad-slider-val" id="cadParam2Val">52%</span>
+              </span>
+              <input type="range" id="cadParam2" class="cad-range" min="0" max="100" value="52" />
+            </label>
+          </div>
+          <div class="cad-dock-actions">
+            <button id="cadSweepBtn" class="aui-btn aui-btn-primary aui-shimmer" data-magnetic type="button">AI Agent Sweep</button>
+            <button id="cadWireframeBtn" class="aui-btn aui-btn-secondary" type="button">X-Ray / Shaded</button>
+            <button id="cadResetBtn" class="aui-btn aui-btn-outline" type="button">Reset 3D View</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Experience with Scroll-Driven Laser Timeline -->
     <section class="section-block" id="experience">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-index">SECTION I</span>
+      <div class="section-head aui-reveal">
+        <div class="section-title-group">
+          <span class="section-kicker">01 / EXPERIENCE</span>
           <h2 id="experienceTitle"></h2>
-          <p class="section-subtitle" id="experienceSubtitle"></p>
+          <p class="section-sub" id="experienceSubtitle"></p>
         </div>
-        <div class="filter-pills no-print" id="expFilters" role="tablist"></div>
+        <div class="aui-segmented aui-segmented-wrap no-print" id="expFilters" role="tablist"></div>
       </div>
-      <div class="deco-divider"><span></span><i></i><span></span></div>
-      <div class="timeline" id="experienceList"></div>
+      <div class="timeline-rail-wrap">
+        <div class="timeline-spine-track no-print" aria-hidden="true">
+          <div class="timeline-laser-fill" id="timelineLaserFill"></div>
+        </div>
+        <div class="timeline-stack" id="experienceList"></div>
+      </div>
     </section>
 
-    <!-- Education Section -->
+    <!-- Section 2: Education -->
     <section class="section-block" id="education">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-index">SECTION II</span>
+      <div class="section-head aui-reveal">
+        <div class="section-title-group">
+          <span class="section-kicker">02 / EDUCATION</span>
           <h2 id="educationTitle"></h2>
-          <p class="section-subtitle" id="educationSubtitle"></p>
+          <p class="section-sub" id="educationSubtitle"></p>
         </div>
       </div>
-      <div class="deco-divider"><span></span><i></i><span></span></div>
-      <div class="edu-grid" id="educationList"></div>
+      <div class="edu-bento" id="educationList"></div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Section 3: Engineering Projects -->
     <section class="section-block" id="projects">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-index">SECTION III</span>
+      <div class="section-head aui-reveal">
+        <div class="section-title-group">
+          <span class="section-kicker">03 / ENGINEERING PROJECTS</span>
           <h2 id="projectsTitle"></h2>
-          <p class="section-subtitle" id="projectsSubtitle"></p>
+          <p class="section-sub" id="projectsSubtitle"></p>
         </div>
+        <div class="aui-segmented aui-segmented-wrap no-print" id="projectFilters" role="tablist"></div>
       </div>
-      <div class="deco-divider"><span></span><i></i><span></span></div>
       <div class="projects-grid" id="projectsList"></div>
     </section>
 
-    <!-- Interactive Skills Matrix -->
-    <section class="section-block" id="skills">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-index">SECTION IV</span>
-          <h2 id="skillsTitle"></h2>
-          <p class="section-subtitle" id="skillsSubtitle"></p>
+    <!-- Section 4: Awards & Leadership -->
+    <section class="section-block" id="leadership">
+      <div class="section-head aui-reveal">
+        <div class="section-title-group">
+          <span class="section-kicker">04 / AWARDS &amp; LEADERSHIP</span>
+          <h2 id="leadershipTitle"></h2>
+          <p class="section-sub" id="leadershipSubtitle"></p>
         </div>
       </div>
-      <div class="deco-divider"><span></span><i></i><span></span></div>
-      <div class="skills-toolbar no-print">
-        <div class="filter-pills" id="skillFilters"></div>
-        <input type="search" id="skillSearch" class="search-input" placeholder="Search skills..." aria-label="Search skills" />
+      <div class="bento-two-col">
+        <div class="bento-col">
+          <h3 class="sub-column-heading" id="awardsHeading"></h3>
+          <div class="stack-list" id="awardsList"></div>
+        </div>
+        <div class="bento-col">
+          <h3 class="sub-column-heading" id="volunteeringHeading"></h3>
+          <div class="stack-list" id="leadershipList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive Skills Matrix -->
+    <section class="section-block" id="skills">
+      <div class="section-head aui-reveal">
+        <div class="section-title-group">
+          <span class="section-kicker">05 / SKILLS &amp; TOOLCHAIN</span>
+          <h2 id="skillsTitle"></h2>
+          <p class="section-sub" id="skillsSubtitle"></p>
+        </div>
+      </div>
+      <div class="skills-toolbar no-print aui-reveal">
+        <div class="aui-segmented aui-segmented-wrap" id="skillFilters" role="tablist"></div>
+        <div class="search-shell">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" id="skillSearch" class="aui-input" placeholder="Filter tools, CAD, Python..." aria-label="Search skills" />
+        </div>
       </div>
       <div class="skills-grid" id="skillsGrid"></div>
     </section>
 
-    <!-- Languages & Certifications -->
+    <!-- Section 6: Languages, Certifications & Interests -->
     <section class="section-block" id="languages">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-index">SECTION V</span>
+      <div class="section-head aui-reveal">
+        <div class="section-title-group">
+          <span class="section-kicker">06 / LANGUAGES &amp; CREDENTIALS</span>
           <h2 id="languagesTitle"></h2>
         </div>
       </div>
-      <div class="deco-divider"><span></span><i></i><span></span></div>
-      <div class="two-col-grid">
-        <div class="card">
-          <div class="lang-bars" id="languagesList"></div>
+      <div class="bento-three-col">
+        <div class="aui-card aui-card-hover aui-reveal" data-spotlight data-tilt3d data-tilt-max="6">
+          <h3 class="card-kicker" id="langCardTitle"></h3>
+          <div class="lang-list" id="languagesList"></div>
         </div>
-        <div class="card">
+        <div class="aui-card aui-card-hover aui-reveal" data-spotlight data-tilt3d data-tilt-max="6">
+          <h3 class="card-kicker" id="certCardTitle"></h3>
           <ul class="cert-list" id="certificationsList"></ul>
+        </div>
+        <div class="aui-card aui-card-hover aui-reveal" data-spotlight data-tilt3d data-tilt-max="6">
+          <h3 class="card-kicker" id="interestsCardTitle"></h3>
+          <div class="interests-wrap" id="interestsList"></div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="section-block contact-section" id="contact">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-index">SECTION VI</span>
-          <h2 id="contactTitle"></h2>
-          <p class="section-subtitle" id="contactSubtitle"></p>
-        </div>
-      </div>
-      <div class="deco-divider"><span></span><i></i><span></span></div>
-      <div class="contact-card" id="contactCard"></div>
+    <!-- Section 7: Direct Contact CTA -->
+    <section class="section-block" id="contact">
+      <div class="aui-card contact-cta aui-reveal" data-spotlight data-tilt3d data-tilt-max="3" id="contactCard"></div>
     </section>
   </main>
 
   <footer class="site-footer no-print">
     <div class="container footer-inner">
-      <span>THIBAULT GINDRE | SWISS ENGINEERING PORTFOLIO (EN / FR / DE)</span>
-      <span>VERIFIED CANDIDATE FACTS | STATIC EDITION</span>
+      <span class="mono-meta">Thibault Gindre | Switzerland Engineering Portfolio (EN / FR / DE)</span>
+      <span class="mono-meta">3D Parametric CAD Studio | Verified CV Facts</span>
     </div>
   </footer>
 
-  <script src="data_cv.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+  <script src="data_cv.js?v=7"></script>
+  <script src="engine3d.js?v=7"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>
